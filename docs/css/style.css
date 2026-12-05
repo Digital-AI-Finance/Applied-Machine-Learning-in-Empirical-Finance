@@ -941,15 +941,13 @@ main {
     white-space: nowrap;
 }
 .timeline-meta .tag-paper,
-[data-theme="dark"] .timeline-meta .tag.tag-paper,
-.timeline-meta .tag-research-code,
-[data-theme="dark"] .timeline-meta .tag.tag-research-code {
+[data-theme="dark"] .timeline-meta .tag.tag-paper {
     background: var(--primary-light);
     color: var(--primary-dark);
     border-color: var(--primary-light);
 }
-.timeline-meta .tag-tooling-code,
-[data-theme="dark"] .timeline-meta .tag.tag-tooling-code {
+.timeline-meta .tag-code,
+[data-theme="dark"] .timeline-meta .tag.tag-code {
     background: var(--tooling-light);
     color: var(--tooling);
     border-color: var(--tooling-light);
