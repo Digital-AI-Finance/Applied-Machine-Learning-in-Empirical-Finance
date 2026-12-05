@@ -1,0 +1,82 @@
+# Monthly refresh of docs/data/publications.json from OpenAlex.
+#
+# Ordinary changes (new titles, updated citation counts) are committed and
+# published automatically. If a title disappears or more than 10 new titles
+# arrive at once, the run stops without publishing and GitHub sends an e-mail.
+# After checking the lists in the run log, start the workflow by hand
+# (Actions > Update publications > Run workflow) with
+# "accept_unusual_changes" ticked.
+
+name: Update publications
+
+on:
+  schedule:
+    - cron: "0 5 1 * *"  # 1st of every month, 05:00 UTC
+  workflow_dispatch:
+    inputs:
+      accept_unusual_changes:
+        description: "Publish even if titles disappeared or more than 10 new titles arrived"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-publications
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install "requests==2.32.5"
+
+      - name: Keep previous snapshot
+        run: cp docs/data/publications.json "$RUNNER_TEMP/publications_previous.json"
+
+      - name: Fetch publications from OpenAlex
+        working-directory: docs/scripts
+        run: python fetch_openalex.py
+
+      - name: Run tests and author check
+        working-directory: docs/scripts
+        run: |
+          python -m unittest test_verify_publications test_fetch_openalex test_check_publication_changes
+          python verify_publications.py
+
+      - name: Check for unusual changes
+        id: check
+        working-directory: docs/scripts
+        env:
+          ACCEPT_UNUSUAL: ${{ inputs.accept_unusual_changes }}
+        run: |
+          if [ "$ACCEPT_UNUSUAL" = "true" ]; then
+            python check_publication_changes.py "$RUNNER_TEMP/publications_previous.json" ../data/publications.json --accept-unusual
+          else
+            python check_publication_changes.py "$RUNNER_TEMP/publications_previous.json" ../data/publications.json
+          fi
+
+      - name: Commit and push
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/publications.json
+          git commit -m "data(publications): refresh OpenAlex snapshot"
+          git push
+
+      - name: Rebuild GitHub Pages
+        if: steps.check.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
