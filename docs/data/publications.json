@@ -1,85 +1,309 @@
 {
   "project": "Applied Machine Learning in Empirical Finance",
-  "generated": "2026-10-12 23:57:01",
+  "generated": "2026-12-05 11:31:25",
   "statistics": {
-    "total_publications": 72,
-    "total_all_publications": 164,
-    "total_citations": 1089,
+    "total_publications": 77,
+    "total_all_publications": 163,
+    "total_citations": 1878,
     "by_year": {
       "2006": 1,
       "2007": 1,
       "2008": 1,
       "2009": 3,
-      "2010": 1,
+      "2010": 2,
       "2011": 1,
       "2012": 1,
-      "2013": 1,
-      "2017": 9,
-      "2018": 2,
-      "2019": 3,
+      "2013": 2,
+      "2014": 1,
+      "2017": 7,
+      "2018": 3,
+      "2019": 2,
       "2020": 3,
-      "2021": 9,
-      "2022": 5,
-      "2023": 12,
-      "2024": 9,
-      "2025": 6,
-      "2026": 4
+      "2021": 8,
+      "2022": 3,
+      "2023": 14,
+      "2024": 6,
+      "2025": 7,
+      "2026": 10,
+      "2027": 1
     },
-    "recent_count": 31,
+    "recent_count": 24,
     "top_cited": [
       {
         "title": "When machines read the news: Using automated text analytics to quantify high frequency news-implied market reactions",
         "year": 2010,
-        "citations": 266
+        "citations": 334
       },
       {
         "title": "A Statistical Analysis of Cryptocurrencies",
         "year": 2017,
-        "citations": 195
+        "citations": 250
       },
       {
         "title": "A STATISTICAL RISK ASSESSMENT OF BITCOIN AND ITS EXTREME TAIL BEHAVIOR",
         "year": 2017,
-        "citations": 144
+        "citations": 179
+      },
+      {
+        "title": "Explainable AI in Credit Risk Management",
+        "year": 2021,
+        "citations": 119
+      },
+      {
+        "title": "An Analysis of Occupational Pension Provision: From Evaluation to Redesign",
+        "year": 2010,
+        "citations": 88
       },
       {
         "title": "Buzzwords build momentum: Global financial Twitter sentiment and the aggregate stock market",
         "year": 2019,
-        "citations": 63
-      },
-      {
-        "title": "Bitcoin and Cryptocurrencies—Not for the Faint-Hearted",
-        "year": 2017,
-        "citations": 57
-      },
-      {
-        "title": "Leveraging network topology for credit risk assessment in P2P lending: A comparative study under the lens of machine learning",
-        "year": 2024,
-        "citations": 31
-      },
-      {
-        "title": "Navigating the Environmental, Social, and Governance (ESG) landscape: constructing a robust and reliable scoring engine - insights into Data Source Selection, Indicator Determination, Weighting and Aggregation Techniques, and Validation Processes for Comprehensive ESG Scoring Systems",
-        "year": 2023,
-        "citations": 31
-      },
-      {
-        "title": "Predicting Bid–Ask Spreads Using Long‐Memory Autoregressive Conditional Poisson Models",
-        "year": 2013,
-        "citations": 28
-      },
-      {
-        "title": "Predicting Bid-Ask Spreads Using Long Memory Autoregressive Conditional Poisson Models",
-        "year": 2011,
-        "citations": 25
+        "citations": 83
       },
       {
         "title": "An analytical approach to credit risk assessment using machine learning models",
         "year": 2025,
-        "citations": 24
+        "citations": 72
+      },
+      {
+        "title": "Bitcoin and Cryptocurrencies—Not for the Faint-Hearted",
+        "year": 2017,
+        "citations": 64
+      },
+      {
+        "title": "Government ownership and the capital structure of firms: Analysis of an institutional context from China",
+        "year": 2018,
+        "citations": 59
+      },
+      {
+        "title": "Navigating the Environmental, Social, and Governance (ESG) landscape: constructing a robust and reliable scoring engine - insights into Data Source Selection, Indicator Determination, Weighting and Aggregation Techniques, and Validation Processes for Comprehensive ESG Scoring Systems",
+        "year": 2023,
+        "citations": 52
       }
     ]
   },
   "publications": [
+    {
+      "id": "https://openalex.org/W7133501579",
+      "title": "Data and Code to reproduce results in paper \"A Systematic Literature Review on Graph-Based Models in Credit Risk Assessment\"",
+      "year": 2027,
+      "doi": "10.5281/zenodo.18864873",
+      "authors": [
+        {
+          "name": "Lennart John Baals",
+          "orcid": "0000-0002-7737-9675"
+        },
+        {
+          "name": "Yiting Liu",
+          "orcid": "0009-0006-9554-8205"
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        },
+        {
+          "name": "Branka Hadji Misheva",
+          "orcid": "0000-0001-7020-3469"
+        }
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "review",
+      "cited_by_count": 0,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.5281/zenodo.18864873",
+      "concepts": [
+        "Centrality",
+        "Computer science",
+        "Credit risk",
+        "Graphical model",
+        "Financial networks"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7128361419",
+      "title": "Digital assets: risks, regulations, mitigation",
+      "year": 2026,
+      "doi": "10.1186/s40854-025-00848-y",
+      "authors": [
+        {
+          "name": "Huei-Wen Teng",
+          "orcid": "0000-0002-3651-9934"
+        },
+        {
+          "name": "Wolfgang Karl Härdle",
+          "orcid": "0000-0001-5600-3014"
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        },
+        {
+          "name": "Daniel Traian Pele",
+          "orcid": ""
+        },
+        {
+          "name": "Lennart John Baals",
+          "orcid": "0000-0002-7737-9675"
+        },
+        {
+          "name": "Vassilios G. Papavassiliou",
+          "orcid": "0000-0003-4915-3297"
+        },
+        {
+          "name": "Karolina Bolesta",
+          "orcid": "0000-0002-9668-5782"
+        },
+        {
+          "name": "Audrius Kabašinskas",
+          "orcid": "0000-0001-6863-5895"
+        },
+        {
+          "name": "Olivija Filipovska",
+          "orcid": ""
+        },
+        {
+          "name": "Nikolaos S. Thomaidis",
+          "orcid": "0000-0002-6796-6171"
+        }
+      ],
+      "venue": "Financial Innovation",
+      "type": "article",
+      "cited_by_count": 30,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1186/s40854-025-00848-y.pdf",
+      "concepts": [
+        "Harmonization",
+        "Business",
+        "Arbitrage",
+        "Corporate governance",
+        "Position (finance)"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7171995790",
+      "title": "Taxonomy of fraud types in alternative finance using hybrid systematic review",
+      "year": 2026,
+      "doi": "10.1016/j.jjimei.2026.100435",
+      "authors": [
+        {
+          "name": "Ioana-Florina Coita",
+          "orcid": "0000-0002-0782-2790"
+        },
+        {
+          "name": "Marcos Machado",
+          "orcid": "0000-0003-1056-2368"
+        },
+        {
+          "name": "Lucia Gomez Teijeiro",
+          "orcid": "0000-0002-3914-8868"
+        },
+        {
+          "name": "Karsten Wenzlaff",
+          "orcid": "0000-0002-3670-9703"
+        },
+        {
+          "name": "Andreas Gregoriades",
+          "orcid": "0000-0002-7422-1514"
+        },
+        {
+          "name": "Christos Themistocleous",
+          "orcid": "0000-0001-9074-7711"
+        },
+        {
+          "name": "Frédérik Sinan Bernard",
+          "orcid": "0009-0000-4558-1417"
+        },
+        {
+          "name": "Ramona Rupeika-Apoga",
+          "orcid": "0000-0002-3941-0723"
+        },
+        {
+          "name": "Huei-Wen Teng",
+          "orcid": "0000-0002-3651-9934"
+        },
+        {
+          "name": "Anastas Dzurovski",
+          "orcid": "0000-0002-2105-744X"
+        }
+      ],
+      "venue": "International Journal of Information Management Data Insights",
+      "type": "review",
+      "cited_by_count": 3,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S2667096826000480/pdf",
+      "concepts": [
+        "Systematic review",
+        "Benchmarking",
+        "Computer science",
+        "Misrepresentation",
+        "Valuation (finance)"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ],
+      "ml_finance_relevant": false
+    },
+    {
+      "id": "https://openalex.org/W7164216475",
+      "title": "Anatomy of peer-to-peer (P2P) lending fraud: A review with managerial implications",
+      "year": 2026,
+      "doi": "10.1016/j.jjimei.2026.100425",
+      "authors": [
+        {
+          "name": "Marcos Machado",
+          "orcid": "0000-0003-1056-2368"
+        },
+        {
+          "name": "Ioana-Florina Coita",
+          "orcid": "0000-0002-0782-2790"
+        },
+        {
+          "name": "Lucia Gomez",
+          "orcid": ""
+        },
+        {
+          "name": "Karsten Wenzlaff",
+          "orcid": "0000-0002-3670-9703"
+        },
+        {
+          "name": "Wouter van Heeswijk",
+          "orcid": "0000-0002-5413-9660"
+        },
+        {
+          "name": "Frédérik Sinan Bernard",
+          "orcid": "0009-0000-4558-1417"
+        },
+        {
+          "name": "Marius Vlad Pop",
+          "orcid": "0000-0001-5084-9633"
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        }
+      ],
+      "venue": "International Journal of Information Management Data Insights",
+      "type": "article",
+      "cited_by_count": 1,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1016/j.jjimei.2026.100425",
+      "concepts": [
+        "Business",
+        "Accounting",
+        "Government (linguistics)",
+        "Finance",
+        "Economics"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ],
+      "ml_finance_relevant": false
+    },
     {
       "id": "https://openalex.org/W7203669873",
       "title": "Tail risk of Bitcoin and major cryptocurrencies: a distributional and extreme-value analysis",
@@ -87,7 +311,7 @@
       "doi": "10.1007/s44491-026-00008-7",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -120,13 +344,138 @@
       ]
     },
     {
+      "id": "https://openalex.org/W7169836281",
+      "title": "Racing the News: Nanosecond Market Efficiency at Eurex and CME",
+      "year": 2026,
+      "doi": "10.2139/ssrn.7157232",
+      "authors": [
+        {
+          "name": "Rahul Tak",
+          "orcid": "0009-0004-6522-6630"
+        },
+        {
+          "name": "Stefan Schlamp",
+          "orcid": "0000-0002-9933-3096"
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        },
+        {
+          "name": "Daniel Traian Pele",
+          "orcid": "0000-0002-5891-5495"
+        }
+      ],
+      "venue": "SSRN Electronic Journal",
+      "type": "preprint",
+      "cited_by_count": 0,
+      "is_open_access": true,
+      "oa_url": "https://zenodo.org/records/24283788/files/ssrn-7157232.pdf",
+      "concepts": [
+        "Profitability index",
+        "Sharpe ratio",
+        "Econometrics",
+        "Nanosecond",
+        "Economics"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7118827264",
+      "title": "\"Crypto Currency Returns\"",
+      "year": 2026,
+      "doi": "10.2139/ssrn.6008194",
+      "authors": [
+        {
+          "name": "Siang-Li Jheng",
+          "orcid": "0009-0006-2379-4212"
+        },
+        {
+          "name": "Stefan Gaman",
+          "orcid": "0009-0003-3118-5319"
+        },
+        {
+          "name": "Alexandra Ioana Conda",
+          "orcid": ""
+        },
+        {
+          "name": "Daniel Traian Pele",
+          "orcid": "0000-0002-5891-5495"
+        },
+        {
+          "name": "Wolfgang Karl Härdle",
+          "orcid": "0000-0001-5600-3014"
+        },
+        {
+          "name": "Huei-Wen Teng",
+          "orcid": "0000-0002-3651-9934"
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        }
+      ],
+      "venue": "SSRN Electronic Journal",
+      "type": "preprint",
+      "cited_by_count": 0,
+      "is_open_access": true,
+      "oa_url": "https://zenodo.org/records/24366570/files/ssrn-6008194.pdf",
+      "concepts": [
+        "Cryptocurrency",
+        "Currency",
+        "Portfolio",
+        "Asset (computer security)",
+        "Economics"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7125700558",
+      "title": "Nanosecond Microstructure: High-Frequency Traders Participation Stylized Facts",
+      "year": 2026,
+      "doi": "10.2139/ssrn.6031357",
+      "authors": [
+        {
+          "name": "Gabin Taibi",
+          "orcid": "0009-0004-1815-8743"
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        },
+        {
+          "name": "Stefan Schlamp",
+          "orcid": "0000-0002-9933-3096"
+        }
+      ],
+      "venue": "SSRN Electronic Journal",
+      "type": "preprint",
+      "cited_by_count": 0,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.2139/ssrn.6031357",
+      "concepts": [
+        "Stylized fact",
+        "Futures contract",
+        "Economics",
+        "Econometrics",
+        "Financial economics"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ]
+    },
+    {
       "id": "https://openalex.org/W7155499359",
       "title": "Predicting the Next Words From Shannon's Entropy to Large Language Models",
       "year": 2026,
       "doi": "10.2139/ssrn.6616078",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -153,7 +502,7 @@
       "doi": "10.2139/ssrn.6992098",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -180,7 +529,7 @@
       "doi": "10.2139/ssrn.6996338",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -202,42 +551,120 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W7169836281",
-      "title": "Racing the News: Nanosecond Market Efficiency at Eurex and CME",
+      "id": "https://openalex.org/W7224575865",
+      "title": "CAST: An Interpretable Evidence-Based Confidence Estimation Tool for RAG with Human-in-the-Loop Verification",
       "year": 2026,
-      "doi": "10.2139/ssrn.7157232",
+      "doi": "10.18653/2026.finnlp-1.26",
       "authors": [
         {
-          "name": "Rahul Tak",
-          "orcid": "0009-0004-6522-6630"
+          "name": "Xutong Liu",
+          "orcid": ""
         },
         {
-          "name": "Stefan Schlamp",
-          "orcid": "0000-0002-9933-3096"
+          "name": "Morris Groot Beumer",
+          "orcid": ""
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
-          "name": "Daniel Traian Pele",
-          "orcid": "0000-0002-5891-5495"
+          "name": "Max Baak",
+          "orcid": ""
+        }
+      ],
+      "venue": "Workshop on Financial Technology and Natural Language Processing (FinNLP)",
+      "type": "conference-paper",
+      "cited_by_count": 0,
+      "is_open_access": true,
+      "oa_url": "https://aclanthology.org/2026.finnlp-1.26.pdf",
+      "concepts": [
+        "Computer science",
+        "Artificial intelligence",
+        "Pattern recognition (psychology)",
+        "Estimation",
+        "Data mining"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7242328477",
+      "title": "Credit Risk Prediction via Graph Neural Networks with Homophily-Guided Graph Construction",
+      "year": 2026,
+      "doi": "10.2139/ssrn.7739759",
+      "authors": [
+        {
+          "name": "Yiting Liu",
+          "orcid": "0009-0006-9554-8205"
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        },
+        {
+          "name": "Branka Hadji Misheva",
+          "orcid": "0000-0001-7020-3469"
+        },
+        {
+          "name": "Lucía Gómez",
+          "orcid": "0000-0002-3914-8868"
         }
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
       "cited_by_count": 0,
       "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.7157232",
+      "oa_url": "https://doi.org/10.2139/ssrn.7739759",
       "concepts": [
-        "Profitability index",
-        "Sharpe ratio",
-        "Econometrics",
-        "Nanosecond",
-        "Economics"
+        "Computer science",
+        "Graph",
+        "Benchmark (surveying)",
+        "Artificial neural network",
+        "Machine learning"
       ],
       "team_authors": [
         "Joerg Osterrieder"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7126182322",
+      "title": "Sustainability-Related Risks in Credit Risk Modeling: Evidence, Limitations, and the Role of Machine Learning",
+      "year": 2026,
+      "doi": "10.2139/ssrn.6046795",
+      "authors": [
+        {
+          "name": "Manuele Massei",
+          "orcid": "0009-0006-3277-9794"
+        },
+        {
+          "name": "W.J.A. van Heeswijk",
+          "orcid": "0000-0002-5413-9660"
+        },
+        {
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
+        },
+        {
+          "name": "Laura Spierdijk",
+          "orcid": "0000-0002-1573-0570"
+        }
+      ],
+      "venue": "SSRN Electronic Journal",
+      "type": "preprint",
+      "cited_by_count": 0,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.2139/ssrn.6046795",
+      "concepts": [
+        "Credit risk",
+        "Machine learning",
+        "Sustainability",
+        "Corporate governance",
+        "Artificial intelligence"
+      ],
+      "team_authors": [
+        "Xiaohong Huang"
       ]
     },
     {
@@ -255,13 +682,13 @@
           "orcid": "0000-0002-4716-549X"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "Decision Analytics Journal",
       "type": "article",
-      "cited_by_count": 24,
+      "cited_by_count": 72,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.1016/j.dajour.2025.100605",
       "concepts": [
@@ -270,41 +697,6 @@
         "Machine learning",
         "Artificial intelligence",
         "Actuarial science"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4407070070",
-      "title": "Modeling commodity price co-movement: building on traditional time series models and exploring applications of machine learning algorithms",
-      "year": 2025,
-      "doi": "10.1007/s10203-025-00512-1",
-      "authors": [
-        {
-          "name": "Luca L. Kozian",
-          "orcid": ""
-        },
-        {
-          "name": "Marcos Machado",
-          "orcid": "0000-0003-1056-2368"
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        }
-      ],
-      "venue": "Decisions in Economics and Finance",
-      "type": "article",
-      "cited_by_count": 5,
-      "is_open_access": true,
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10203-025-00512-1.pdf",
-      "concepts": [
-        "Movement (music)",
-        "Series (stratigraphy)",
-        "Commodity",
-        "Computer science",
-        "Machine learning"
       ],
       "team_authors": [
         "Joerg Osterrieder"
@@ -325,13 +717,13 @@
           "orcid": "0000-0003-1056-2368"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "Data & Knowledge Engineering",
       "type": "article",
-      "cited_by_count": 4,
+      "cited_by_count": 17,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.1016/j.datak.2025.102490",
       "concepts": [
@@ -340,6 +732,72 @@
         "Series (stratigraphy)",
         "Business",
         "Time series"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4407196392",
+      "title": "Debt's shadow: How leverage weighs down investment",
+      "year": 2025,
+      "doi": "10.1016/j.iref.2025.103931",
+      "authors": [
+        {
+          "name": "S.M. Zubair",
+          "orcid": ""
+        },
+        {
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
+        }
+      ],
+      "venue": "International Review of Economics & Finance",
+      "type": "article",
+      "cited_by_count": 10,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1016/j.iref.2025.103931",
+      "concepts": [
+        "Leverage (statistics)",
+        "Economics",
+        "Shadow (psychology)",
+        "Debt",
+        "Monetary economics"
+      ],
+      "team_authors": [
+        "Xiaohong Huang"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4407070070",
+      "title": "Modeling commodity price co-movement: building on traditional time series models and exploring applications of machine learning algorithms",
+      "year": 2025,
+      "doi": "10.1007/s10203-025-00512-1",
+      "authors": [
+        {
+          "name": "Luca L. Kozian",
+          "orcid": ""
+        },
+        {
+          "name": "Marcos Machado",
+          "orcid": "0000-0003-1056-2368"
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        }
+      ],
+      "venue": "Decisions in Economics and Finance",
+      "type": "article",
+      "cited_by_count": 8,
+      "is_open_access": true,
+      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10203-025-00512-1.pdf",
+      "concepts": [
+        "Movement (music)",
+        "Series (stratigraphy)",
+        "Commodity",
+        "Computer science",
+        "Machine learning"
       ],
       "team_authors": [
         "Joerg Osterrieder"
@@ -360,7 +818,7 @@
           "orcid": "0000-0002-2646-9937"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -378,7 +836,7 @@
       ],
       "venue": "Frontiers in Artificial Intelligence",
       "type": "editorial",
-      "cited_by_count": 1,
+      "cited_by_count": 5,
       "is_open_access": true,
       "oa_url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1715929/pdf",
       "concepts": [
@@ -393,23 +851,59 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4407757437",
+      "title": "Keep Up With the Joneses: Founders and Family Business Philanthropy",
+      "year": 2025,
+      "doi": "10.1111/beer.12794",
+      "authors": [
+        {
+          "name": "Kun Wang",
+          "orcid": "0000-0002-1239-5383"
+        },
+        {
+          "name": "Yingkai Tang",
+          "orcid": ""
+        },
+        {
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
+        }
+      ],
+      "venue": "Business Ethics the Environment & Responsibility",
+      "type": "article",
+      "cited_by_count": 5,
+      "is_open_access": true,
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/beer.12794",
+      "concepts": [
+        "Keeping up with the Joneses",
+        "Face (sociological concept)",
+        "Family business",
+        "Marketing",
+        "Business"
+      ],
+      "team_authors": [
+        "Xiaohong Huang"
+      ],
+      "ml_finance_relevant": false
+    },
+    {
       "id": "https://openalex.org/W4406842556",
       "title": "Reaction Times to Economic News in High-Frequency Trading: An Analysis of Latency and Informed Trading Ahead of Macro-News Announcements",
       "year": 2025,
       "doi": "10.2139/ssrn.5112295",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
           "name": "Stefan Schlamp",
-          "orcid": ""
+          "orcid": "0000-0002-9933-3096"
         }
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 1,
+      "cited_by_count": 3,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.2139/ssrn.5112295",
       "concepts": [
@@ -425,68 +919,13 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4414257412",
-      "title": "Anatomy of Peer-to-Peer (P2P) Lending Fraud: A Review with Managerial Implications",
-      "year": 2025,
-      "doi": "10.20944/preprints202509.1144.v1",
-      "authors": [
-        {
-          "name": "Ioana-Florina Coita",
-          "orcid": "0000-0002-0782-2790"
-        },
-        {
-          "name": "Marcos Machado",
-          "orcid": "0000-0003-1056-2368"
-        },
-        {
-          "name": "Lucia Gomez",
-          "orcid": ""
-        },
-        {
-          "name": "Karsten Wenzlaff",
-          "orcid": "0000-0002-3670-9703"
-        },
-        {
-          "name": "Wouter van Heeswijk",
-          "orcid": "0000-0002-5413-9660"
-        },
-        {
-          "name": "Frédérik Sinan Bernard",
-          "orcid": "0009-0000-4558-1417"
-        },
-        {
-          "name": "Marius Vlad Pop",
-          "orcid": "0000-0001-5084-9633"
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        }
-      ],
-      "venue": "Preprints.org",
-      "type": "preprint",
-      "cited_by_count": 0,
-      "is_open_access": true,
-      "oa_url": "https://www.preprints.org/frontend/manuscript/dfa0ca0d61fbee128842facdffe1a242/download_pub",
-      "concepts": [
-        "Business",
-        "Financial services",
-        "Analytics",
-        "Identity theft",
-        "Inclusion (mineral)"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ]
-    },
-    {
       "id": "https://openalex.org/W4406329469",
       "title": "Implementation of Share Buybacks and Their Impact on Corporate Governance",
       "year": 2025,
       "doi": "10.2139/ssrn.5019696",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -496,7 +935,7 @@
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.2139/ssrn.5019696",
       "concepts": [
@@ -506,6 +945,28 @@
         "Monetary economics",
         "Accounting"
       ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ],
+      "ml_finance_relevant": false
+    },
+    {
+      "id": "https://openalex.org/W4416312488",
+      "title": "NLP - Tokenization and Subword Models",
+      "year": 2025,
+      "doi": "10.24818/ida-cl/2025.77",
+      "authors": [
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        }
+      ],
+      "venue": "",
+      "type": "other",
+      "cited_by_count": 1,
+      "is_open_access": false,
+      "oa_url": null,
+      "concepts": [],
       "team_authors": [
         "Joerg Osterrieder"
       ],
@@ -522,7 +983,7 @@
           "orcid": "0000-0002-7737-9675"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -552,8 +1013,7 @@
       ],
       "team_authors": [
         "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
+      ]
     },
     {
       "id": "https://openalex.org/W4413850493",
@@ -566,7 +1026,7 @@
           "orcid": "0000-0002-7737-9675"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -598,7 +1058,7 @@
       "doi": "10.24818/ida-ql/2025.223",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -620,7 +1080,7 @@
       "doi": "10.24818/ida-ql/2025.227",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -642,7 +1102,7 @@
       "doi": "10.24818/ida-ql/2025.224",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -664,7 +1124,7 @@
       "doi": "10.24818/ida-ql/2025.225",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -686,7 +1146,7 @@
       "doi": "10.24818/ida-ql/2025.222",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -708,7 +1168,7 @@
       "doi": "10.24818/ida-ql/2025.226",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -730,7 +1190,7 @@
       "doi": "10.24818/ida-ql/2025.221",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -752,7 +1212,7 @@
       "doi": "10.24818/ida-ql/2025.220",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -774,7 +1234,7 @@
       "doi": "10.24818/ida-cl/2025.84",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -796,7 +1256,7 @@
       "doi": "10.24818/ida-cl/2025.82",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -818,7 +1278,7 @@
       "doi": "10.24818/ida-cl/2025.79",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -840,7 +1300,7 @@
       "doi": "10.24818/ida-cl/2025.83",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -862,7 +1322,7 @@
       "doi": "10.24818/ida-cl/2025.81",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -884,29 +1344,7 @@
       "doi": "10.24818/ida-cl/2025.80",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        }
-      ],
-      "venue": "",
-      "type": "other",
-      "cited_by_count": 0,
-      "is_open_access": false,
-      "oa_url": null,
-      "concepts": [],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
-      "id": "https://openalex.org/W4416312488",
-      "title": "NLP - Tokenization and Subword Models",
-      "year": 2025,
-      "doi": "10.24818/ida-cl/2025.77",
-      "authors": [
-        {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -928,7 +1366,7 @@
       "doi": "10.24818/ida-cl/2025.76",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -950,7 +1388,7 @@
       "doi": "10.24818/ida-cl/2025.78",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -972,7 +1410,7 @@
       "doi": "10.24818/ida-cl/2025.74",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -994,7 +1432,7 @@
       "doi": "10.24818/ida-cl/2025.71",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -1016,7 +1454,7 @@
       "doi": "10.24818/ida-cl/2025.72",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -1038,7 +1476,7 @@
       "doi": "10.24818/ida-cl/2025.73",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -1054,49 +1492,13 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4417077516",
-      "title": "State-Dependent Pricing in FinTech Credit: Evidence from P2P Lending",
-      "year": 2025,
-      "doi": "10.2139/ssrn.5875004",
-      "authors": [
-        {
-          "name": "Lennart John Baals",
-          "orcid": "0000-0002-7737-9675"
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Ali Hirsa",
-          "orcid": "0000-0001-8931-2163"
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 0,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.5875004",
-      "concepts": [
-        "Underwriting",
-        "Econometrics",
-        "Credit risk",
-        "Loan",
-        "Economics"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
       "id": "https://openalex.org/W7136382002",
       "title": "Natural Language Processing - Introduction",
       "year": 2025,
       "doi": "10.24818/ida-cl/2025.142",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -1117,35 +1519,13 @@
       ]
     },
     {
-      "id": "https://openalex.org/W7136554300",
-      "title": "NLP Decoding Strategies",
-      "year": 2025,
-      "doi": "10.24818/ida-cl/2025.159",
-      "authors": [
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        }
-      ],
-      "venue": "",
-      "type": "other",
-      "cited_by_count": 0,
-      "is_open_access": false,
-      "oa_url": null,
-      "concepts": [],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
       "id": "https://openalex.org/W7136653444",
       "title": "Neural Networks - Introduction",
       "year": 2025,
       "doi": "10.24818/ida-cl/2025.162",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -1161,26 +1541,79 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W7137308784",
-      "title": "NLP Decoding Strategies",
+      "id": "https://openalex.org/W7133584270",
+      "title": "Corporate Social Responsibility, Cost of Debt, and the Moderating Effect of the Worldwide Governance Indicator (WGI)",
       "year": 2025,
-      "doi": "10.24818/ida-cl/2025.161",
+      "doi": null,
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
+          "name": "Cíntia Meireles Urbina",
+          "orcid": ""
+        },
+        {
+          "name": "Tatiana Albanez",
+          "orcid": "0000-0002-4471-6946"
+        },
+        {
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
+        },
+        {
+          "name": "Laura Spierdijk",
+          "orcid": "0000-0002-1573-0570"
         }
       ],
-      "venue": "",
-      "type": "other",
+      "venue": "University of Twente Research Information",
+      "type": "conference-paper",
       "cited_by_count": 0,
-      "is_open_access": false,
-      "oa_url": null,
-      "concepts": [],
+      "is_open_access": true,
+      "oa_url": "https://research.utwente.nl/en/publications/7c12da2c-c9ae-4daa-bad3-2d70b1bb020d",
+      "concepts": [
+        "Business",
+        "Corporate governance",
+        "Accounting",
+        "Finance",
+        "Government (linguistics)"
+      ],
       "team_authors": [
-        "Joerg Osterrieder"
+        "Xiaohong Huang"
       ],
       "ml_finance_relevant": false
+    },
+    {
+      "id": "https://openalex.org/W4394813939",
+      "title": "How can artificial intelligence help customer intelligence for credit portfolio management? A systematic literature review",
+      "year": 2024,
+      "doi": "10.1016/j.jjimei.2024.100234",
+      "authors": [
+        {
+          "name": "Alessandra Amato",
+          "orcid": ""
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        },
+        {
+          "name": "Marcos Machado",
+          "orcid": "0000-0003-1056-2368"
+        }
+      ],
+      "venue": "International Journal of Information Management Data Insights",
+      "type": "review",
+      "cited_by_count": 47,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1016/j.jjimei.2024.100234",
+      "concepts": [
+        "Portfolio",
+        "Financial services",
+        "Business",
+        "Warning system",
+        "Computer science"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ]
     },
     {
       "id": "https://openalex.org/W4396699123",
@@ -1197,7 +1630,7 @@
           "orcid": "0000-0002-7737-9675"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -1207,7 +1640,7 @@
       ],
       "venue": "Expert Systems with Applications",
       "type": "article",
-      "cited_by_count": 31,
+      "cited_by_count": 40,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.1016/j.eswa.2024.124100",
       "concepts": [
@@ -1216,41 +1649,6 @@
         "Network topology",
         "Topology (electrical circuits)",
         "Through-the-lens metering"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4394813939",
-      "title": "How can artificial intelligence help customer intelligence for credit portfolio management? A systematic literature review",
-      "year": 2024,
-      "doi": "10.1016/j.jjimei.2024.100234",
-      "authors": [
-        {
-          "name": "Alessandra Amato",
-          "orcid": ""
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Marcos Machado",
-          "orcid": "0000-0003-1056-2368"
-        }
-      ],
-      "venue": "International Journal of Information Management Data Insights",
-      "type": "review",
-      "cited_by_count": 20,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.1016/j.jjimei.2024.100234",
-      "concepts": [
-        "Portfolio",
-        "Financial services",
-        "Business",
-        "Warning system",
-        "Computer science"
       ],
       "team_authors": [
         "Joerg Osterrieder"
@@ -1271,7 +1669,7 @@
           "orcid": "0000-0002-7737-9675"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -1281,7 +1679,7 @@
       ],
       "venue": "Finance research letters",
       "type": "article",
-      "cited_by_count": 18,
+      "cited_by_count": 27,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.1016/j.frl.2024.105308",
       "concepts": [
@@ -1290,6 +1688,52 @@
         "Robustness (evolution)",
         "Peer-to-peer",
         "Credit risk"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ],
+      "ml_finance_relevant": false
+    },
+    {
+      "id": "https://openalex.org/W4392011536",
+      "title": "Enhancing Security in Blockchain Networks: Anomalies, Frauds, and Advanced Detection Techniques",
+      "year": 2024,
+      "doi": "10.48550/arxiv.2402.11231",
+      "authors": [
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        },
+        {
+          "name": "Stephen Chan",
+          "orcid": "0000-0002-2312-2137"
+        },
+        {
+          "name": "Jeffrey Chu",
+          "orcid": "0000-0003-1643-8464"
+        },
+        {
+          "name": "Yuanyuan Zhang",
+          "orcid": "0000-0001-9738-604X"
+        },
+        {
+          "name": "Branka Hadji Misheva",
+          "orcid": "0000-0001-7020-3469"
+        },
+        {
+          "name": "Codruța Mare",
+          "orcid": "0000-0002-4920-7462"
+        }
+      ],
+      "venue": "RePEc: Research Papers in Economics",
+      "type": "preprint",
+      "cited_by_count": 27,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2402.11231",
+      "concepts": [
+        "Blockchain",
+        "Computer security",
+        "Computer science"
       ],
       "team_authors": [
         "Joerg Osterrieder"
@@ -1307,7 +1751,7 @@
           "orcid": "0009-0007-8287-1713"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -1317,7 +1761,7 @@
       ],
       "venue": "Information Processing & Management",
       "type": "article",
-      "cited_by_count": 13,
+      "cited_by_count": 24,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.1016/j.ipm.2024.103972",
       "concepts": [
@@ -1346,13 +1790,13 @@
           "orcid": "0000-0003-1056-2368"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "Journal of Retailing and Consumer Services",
       "type": "article",
-      "cited_by_count": 12,
+      "cited_by_count": 24,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.1016/j.jretconser.2024.104101",
       "concepts": [
@@ -1393,7 +1837,7 @@
           "orcid": "0000-0002-5922-707X"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -1403,96 +1847,14 @@
       ],
       "venue": "Physica A Statistical Mechanics and its Applications",
       "type": "article",
-      "cited_by_count": 11,
+      "cited_by_count": 12,
       "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4959727",
+      "oa_url": "https://ris.utwente.nl/ws/files/466049571/1-s2.0-S0378437124006125-main.pdf",
       "concepts": [
         "Stylized fact",
         "Computer science",
         "Economics",
         "Keynesian economics"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
-      "id": "https://openalex.org/W4392011536",
-      "title": "Enhancing Security in Blockchain Networks: Anomalies, Frauds, and Advanced Detection Techniques",
-      "year": 2024,
-      "doi": "10.48550/arxiv.2402.11231",
-      "authors": [
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Stephen Chan",
-          "orcid": "0000-0002-2312-2137"
-        },
-        {
-          "name": "Jeffrey Chu",
-          "orcid": "0000-0003-1643-8464"
-        },
-        {
-          "name": "Yuanyuan Zhang",
-          "orcid": "0000-0001-9738-604X"
-        },
-        {
-          "name": "Branka Hadji Misheva",
-          "orcid": "0000-0001-7020-3469"
-        },
-        {
-          "name": "Codruța Mare",
-          "orcid": "0000-0002-4920-7462"
-        }
-      ],
-      "venue": "RePEc: Research Papers in Economics",
-      "type": "preprint",
-      "cited_by_count": 6,
-      "is_open_access": true,
-      "oa_url": "https://arxiv.org/pdf/2402.11231",
-      "concepts": [
-        "Blockchain",
-        "Computer security",
-        "Computer science"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
-      "id": "https://openalex.org/W4393141759",
-      "title": "Metaverse Non Fungible Tokens",
-      "year": 2024,
-      "doi": "10.2139/ssrn.4733153",
-      "authors": [
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Stephen Chan",
-          "orcid": "0000-0002-2312-2137"
-        },
-        {
-          "name": "Jeffrey Chu",
-          "orcid": "0000-0003-1643-8464"
-        },
-        {
-          "name": "Yuanyuan Zhang",
-          "orcid": "0000-0001-9738-604X"
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 3,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4733153",
-      "concepts": [
-        "Computer science"
       ],
       "team_authors": [
         "Joerg Osterrieder"
@@ -1512,7 +1874,7 @@
       ],
       "venue": "Digital Finance",
       "type": "article",
-      "cited_by_count": 3,
+      "cited_by_count": 11,
       "is_open_access": true,
       "oa_url": "https://link.springer.com/content/pdf/10.1007/s42521-024-00107-2.pdf",
       "concepts": [
@@ -1527,119 +1889,40 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4390663031",
-      "title": "Towards a new PhD Curriculum for Digital Finance",
+      "id": "https://openalex.org/W4393141759",
+      "title": "Metaverse Non Fungible Tokens",
       "year": 2024,
-      "doi": "10.12688/openreseurope.16513.1",
+      "doi": "10.2139/ssrn.4733153",
       "authors": [
         {
-          "name": "Lennart John Baals",
-          "orcid": "0000-0002-7737-9675"
-        },
-        {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
-          "name": "Branka Hadji Misheva",
-          "orcid": "0000-0001-7020-3469"
+          "name": "Stephen Chan",
+          "orcid": "0000-0002-2312-2137"
         },
         {
-          "name": "Yiting Liu",
-          "orcid": "0009-0006-9554-8205"
+          "name": "Jeffrey Chu",
+          "orcid": "0000-0003-1643-8464"
+        },
+        {
+          "name": "Yuanyuan Zhang",
+          "orcid": "0000-0001-9738-604X"
         }
       ],
-      "venue": "Open Research Europe",
-      "type": "article",
-      "cited_by_count": 2,
+      "venue": "SSRN Electronic Journal",
+      "type": "preprint",
+      "cited_by_count": 5,
       "is_open_access": true,
-      "oa_url": "https://doi.org/10.12688/openreseurope.16513.1",
+      "oa_url": "https://doi.org/10.2139/ssrn.4733153",
       "concepts": [
-        "Curriculum",
-        "Soft skills",
-        "Relevance (law)",
-        "Economic shortage",
-        "Quality (philosophy)"
+        "Computer science"
       ],
       "team_authors": [
         "Joerg Osterrieder"
       ],
       "ml_finance_relevant": false
-    },
-    {
-      "id": "https://openalex.org/W4391218623",
-      "title": "Network Centrality and Credit Risk: A Comprehensive Analysis of Peer-to-Peer Lending Dynamics",
-      "year": 2024,
-      "doi": "10.2139/ssrn.4706619",
-      "authors": [
-        {
-          "name": "Yiting Liu",
-          "orcid": "0009-0006-9554-8205"
-        },
-        {
-          "name": "Lennart John Baals",
-          "orcid": "0000-0002-7737-9675"
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Branka Hadji Misheva",
-          "orcid": "0000-0001-7020-3469"
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 2,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4706619",
-      "concepts": [
-        "Centrality",
-        "Loan",
-        "Robustness (evolution)",
-        "Peer-to-peer",
-        "Credit risk"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
-      "id": "https://openalex.org/W4392626702",
-      "title": "Predicting Retail Customers' Distress: Early Warning Systems and Machine Learning Applications",
-      "year": 2024,
-      "doi": "10.2139/ssrn.4730470",
-      "authors": [
-        {
-          "name": "Jaap Beltman",
-          "orcid": ""
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Marcos Machado",
-          "orcid": "0000-0003-1056-2368"
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 2,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4730470",
-      "concepts": [
-        "Warning system",
-        "Business",
-        "Distress",
-        "Early warning system",
-        "Marketing"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ]
     },
     {
       "id": "https://openalex.org/W4400729802",
@@ -1664,7 +1947,7 @@
           "orcid": "0009-0006-9554-8205"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -1686,13 +1969,53 @@
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 2,
+      "cited_by_count": 3,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.2139/ssrn.4893677",
       "concepts": [
         "Computer science",
         "Econometrics",
         "Economics"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ],
+      "ml_finance_relevant": false
+    },
+    {
+      "id": "https://openalex.org/W4390663031",
+      "title": "Towards a new PhD Curriculum for Digital Finance",
+      "year": 2024,
+      "doi": "10.12688/openreseurope.16513.1",
+      "authors": [
+        {
+          "name": "Lennart John Baals",
+          "orcid": "0000-0002-7737-9675"
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        },
+        {
+          "name": "Branka Hadji Misheva",
+          "orcid": "0000-0001-7020-3469"
+        },
+        {
+          "name": "Yiting Liu",
+          "orcid": "0009-0006-9554-8205"
+        }
+      ],
+      "venue": "Open Research Europe",
+      "type": "article",
+      "cited_by_count": 2,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.12688/openreseurope.16513.1",
+      "concepts": [
+        "Curriculum",
+        "Soft skills",
+        "Relevance (law)",
+        "Economic shortage",
+        "Quality (philosophy)"
       ],
       "team_authors": [
         "Joerg Osterrieder"
@@ -1726,15 +2049,15 @@
           "orcid": "0000-0002-4095-092X"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 1,
+      "cited_by_count": 2,
       "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4698153",
+      "oa_url": "https://ris.utwente.nl/ws/files/511484977/ssrn-4698153.pdf",
       "concepts": [
         "Generative grammar",
         "Natural language processing",
@@ -1748,39 +2071,55 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4392720652",
-      "title": "Network Centrality and Credit Risk: A Comprehensive Analysis of Peer-to-Peer Lending Dynamics",
+      "id": "https://openalex.org/W4403244389",
+      "title": "What do we Know About Fraud Detection in Peer-to-Peer Lending? A Systematic Literature Review",
       "year": 2024,
-      "doi": "10.2139/ssrn.4726490",
+      "doi": "10.2139/ssrn.4948657",
       "authors": [
         {
-          "name": "Yiting Liu",
-          "orcid": "0009-0006-9554-8205"
+          "name": "Marcos Machado",
+          "orcid": "0000-0003-1056-2368"
         },
         {
-          "name": "Lennart John Baals",
-          "orcid": "0000-0002-7737-9675"
+          "name": "Ioana-Florina Coita",
+          "orcid": "0000-0002-0782-2790"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Karolina Bolesta",
+          "orcid": "0000-0002-9668-5782"
+        },
+        {
+          "name": "Olivija Filipovska",
+          "orcid": ""
+        },
+        {
+          "name": "Wouter van Heeswijk",
+          "orcid": "0000-0002-5413-9660"
+        },
+        {
+          "name": "José Antonio Muñiz",
+          "orcid": "0000-0003-4129-233X"
+        },
+        {
+          "name": "Frédérik Sinan Bernard",
+          "orcid": "0009-0000-4558-1417"
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Branka Hadji Misheva",
-          "orcid": "0000-0001-7020-3469"
         }
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
       "cited_by_count": 1,
       "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4726490",
+      "oa_url": "https://doi.org/10.2139/ssrn.4948657",
       "concepts": [
-        "Centrality",
-        "Dynamics (music)",
+        "Peer review",
+        "Systematic review",
         "Peer-to-peer",
-        "Computer science",
-        "Business"
+        "Systematic error",
+        "Psychology"
       ],
       "team_authors": [
         "Joerg Osterrieder"
@@ -1788,181 +2127,43 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4394594362",
-      "title": "Forecasting Commercial Customers Credit Risk Through Early Warning Signals Data: A Machine Learning based Approach",
+      "id": "https://openalex.org/W4405312606",
+      "title": "Integrating Early Warning Systems with Customer Segmentation: An Information Management Approach to Identifying Business Opportunities for Commercial Customers in the Financial Industry",
       "year": 2024,
-      "doi": "10.2139/ssrn.4754568",
-      "authors": [
-        {
-          "name": "Marcos Machado",
-          "orcid": "0000-0003-1056-2368"
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Daniel Chen",
-          "orcid": "0000-0002-4716-549X"
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 1,
-      "is_open_access": true,
-      "oa_url": "http://dx.doi.org/10.2139/ssrn.4754568",
-      "concepts": [
-        "Warning system",
-        "Computer science",
-        "Credit risk",
-        "Early warning system",
-        "Business"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4392606005",
-      "title": "Integration of Early Warning Systems and Customer Segmentation Methods in the Financial Industry - A Systematic Literature Review",
-      "year": 2024,
-      "doi": "10.2139/ssrn.4730479",
+      "doi": "10.2139/ssrn.4989541",
       "authors": [
         {
           "name": "Alessandro Amato",
           "orcid": ""
         },
         {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
           "name": "Marcos Machado",
           "orcid": "0000-0003-1056-2368"
+        },
+        {
+          "name": "João Luiz Rebelo Moreira",
+          "orcid": ""
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4730479",
+      "oa_url": "https://doi.org/10.2139/ssrn.4989541",
       "concepts": [
         "Business",
         "Warning system",
-        "Systematic review",
-        "Computer science",
-        "Political science"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
-      "id": "https://openalex.org/W4392607116",
-      "title": "How can Consumers Without Credit History Benefit from the Use of Information Processing and Machine Learning Tools by Financial Institutions?",
-      "year": 2024,
-      "doi": "10.2139/ssrn.4730445",
-      "authors": [
-        {
-          "name": "Marcos Machado",
-          "orcid": "0000-0003-1056-2368"
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Bjoern van Braak",
-          "orcid": ""
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 0,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4730445",
-      "concepts": [
-        "Business",
-        "Finance",
-        "Credit history",
-        "Marketing"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4392607122",
-      "title": "Modeling Commodity Price Co-Movement: Building on Traditional Methods & Exploring Applications of Machine Learning Models",
-      "year": 2024,
-      "doi": "10.2139/ssrn.4730474",
-      "authors": [
-        {
-          "name": "Luca L. Kozian",
-          "orcid": ""
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Marcos Machado",
-          "orcid": "0000-0003-1056-2368"
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 0,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4730474",
-      "concepts": [
-        "Movement (music)",
-        "Commodity",
-        "Economics",
-        "Computer science",
+        "Marketing",
+        "Customer relationship management",
         "Finance"
       ],
       "team_authors": [
         "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
-      "id": "https://openalex.org/W4394828508",
-      "title": "Integrating Early Warning Systems with Customer Segmentation: An Information Management Approach to Identifying Business Opportunities for Commercial Customers in the Financial Industry",
-      "year": 2024,
-      "doi": "10.2139/ssrn.4779632",
-      "authors": [
-        {
-          "name": "Marcos Machado",
-          "orcid": "0000-0003-1056-2368"
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Alessandra Amato",
-          "orcid": "0000-0002-8159-9785"
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 0,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4779632",
-      "concepts": [
-        "Download",
-        "Business",
-        "Warning system",
-        "Computer science",
-        "Segmentation"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
+      ]
     },
     {
       "id": "https://openalex.org/W4400521487",
@@ -2029,69 +2230,13 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4403244389",
-      "title": "What do we Know About Fraud Detection in Peer-to-Peer Lending? A Systematic Literature Review",
-      "year": 2024,
-      "doi": "10.2139/ssrn.4948657",
-      "authors": [
-        {
-          "name": "Marcos Machado",
-          "orcid": "0000-0003-1056-2368"
-        },
-        {
-          "name": "Ioana-Florina Coita",
-          "orcid": "0000-0002-0782-2790"
-        },
-        {
-          "name": "Karolina Bolesta",
-          "orcid": "0000-0002-9668-5782"
-        },
-        {
-          "name": "Olivija Filipovska",
-          "orcid": ""
-        },
-        {
-          "name": "Wouter van Heeswijk",
-          "orcid": "0000-0002-5413-9660"
-        },
-        {
-          "name": "José Antonio Muñiz",
-          "orcid": "0000-0003-4129-233X"
-        },
-        {
-          "name": "Frédérik Sinan Bernard",
-          "orcid": "0009-0000-4558-1417"
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 0,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4948657",
-      "concepts": [
-        "Peer review",
-        "Systematic review",
-        "Peer-to-peer",
-        "Systematic error",
-        "Psychology"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
       "id": "https://openalex.org/W4403595775",
       "title": "Generative Artificial Intelligence for Finance Professionals",
       "year": 2024,
       "doi": "10.2139/ssrn.4956387",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -2113,52 +2258,13 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4405312606",
-      "title": "Integrating Early Warning Systems with Customer Segmentation: An Information Management Approach to Identifying Business Opportunities for Commercial Customers in the Financial Industry",
-      "year": 2024,
-      "doi": "10.2139/ssrn.4989541",
-      "authors": [
-        {
-          "name": "Alessandro Amato",
-          "orcid": ""
-        },
-        {
-          "name": "Marcos Machado",
-          "orcid": "0000-0003-1056-2368"
-        },
-        {
-          "name": "João Luiz Rebelo Moreira",
-          "orcid": ""
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 0,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4989541",
-      "concepts": [
-        "Business",
-        "Warning system",
-        "Marketing",
-        "Customer relationship management",
-        "Finance"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ]
-    },
-    {
       "id": "https://openalex.org/W4405363657",
       "title": "Boards’ Dilemma: The Compounding Problem Hidden in Share Buyback Execution Products",
       "year": 2024,
       "doi": "10.2139/ssrn.5019706",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -2184,6 +2290,38 @@
       "ml_finance_relevant": false
     },
     {
+      "id": "https://openalex.org/W4391548163",
+      "title": "The Impact of Leverage on Firm Investment: Evidence from Korea",
+      "year": 2024,
+      "doi": "10.2139/ssrn.4717475",
+      "authors": [
+        {
+          "name": "S.M. Zubair",
+          "orcid": ""
+        },
+        {
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
+        }
+      ],
+      "venue": "SSRN Electronic Journal",
+      "type": "preprint",
+      "cited_by_count": 0,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.2139/ssrn.4717475",
+      "concepts": [
+        "Leverage (statistics)",
+        "Business",
+        "Investment (military)",
+        "Economics",
+        "Industrial organization"
+      ],
+      "team_authors": [
+        "Xiaohong Huang"
+      ],
+      "ml_finance_relevant": false
+    },
+    {
       "id": "https://openalex.org/W4385277083",
       "title": "Navigating the Environmental, Social, and Governance (ESG) landscape: constructing a robust and reliable scoring engine - insights into Data Source Selection, Indicator Determination, Weighting and Aggregation Techniques, and Validation Processes for Comprehensive ESG Scoring Systems",
       "year": 2023,
@@ -2194,7 +2332,7 @@
           "orcid": "0009-0006-9554-8205"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -2212,7 +2350,7 @@
       ],
       "venue": "Open Research Europe",
       "type": "article",
-      "cited_by_count": 31,
+      "cited_by_count": 52,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.12688/openreseurope.16278.1",
       "concepts": [
@@ -2233,7 +2371,7 @@
       "doi": "10.2139/ssrn.4316650",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -2243,7 +2381,7 @@
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 16,
+      "cited_by_count": 21,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.2139/ssrn.4316650",
       "concepts": [
@@ -2259,19 +2397,85 @@
       "ml_finance_relevant": false
     },
     {
+      "id": "https://openalex.org/W4388685694",
+      "title": "A Hypothesis on Good Practices for AI-based Systems for Financial Time Series Forecasting: Towards Domain-Driven XAI Methods",
+      "year": 2023,
+      "doi": "10.48550/arxiv.2311.07513",
+      "authors": [
+        {
+          "name": "Branka Hadji Misheva",
+          "orcid": "0000-0001-7020-3469"
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        }
+      ],
+      "venue": "RePEc: Research Papers in Economics",
+      "type": "preprint",
+      "cited_by_count": 19,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2311.07513",
+      "concepts": [
+        "Interpretability",
+        "Transparency (behavior)",
+        "Computer science",
+        "Financial services",
+        "Context (archaeology)"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4389286973",
+      "title": "Powerful female CEOs and the capital structure of firms",
+      "year": 2023,
+      "doi": "10.1016/j.jbef.2023.100879",
+      "authors": [
+        {
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
+        },
+        {
+          "name": "Rezaul Kabir",
+          "orcid": "0000-0003-0396-6794"
+        },
+        {
+          "name": "Maximiliaan Willem Pierre Thijssen",
+          "orcid": "0000-0001-8622-3106"
+        }
+      ],
+      "venue": "Journal of Behavioral and Experimental Finance",
+      "type": "article",
+      "cited_by_count": 18,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.1016/j.jbef.2023.100879",
+      "concepts": [
+        "Debt",
+        "Leverage (statistics)",
+        "Prestige",
+        "Power (physics)",
+        "Elite"
+      ],
+      "team_authors": [
+        "Xiaohong Huang"
+      ]
+    },
+    {
       "id": "https://openalex.org/W4313680321",
       "title": "A Primer on Natural Language Processing for Finance",
       "year": 2023,
       "doi": "10.2139/ssrn.4317320",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 10,
+      "cited_by_count": 12,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.2139/ssrn.4317320",
       "concepts": [
@@ -2287,35 +2491,40 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4387577844",
-      "title": "Unraveling market mysteries: a comprehensive review of financial anomalies and puzzles",
+      "id": "https://openalex.org/W4378086067",
+      "title": "Do project quality and founder information signals always matter? Evidence from equity and reward crowdfunding",
       "year": 2023,
-      "doi": "10.12688/openreseurope.16436.1",
+      "doi": "10.1002/ijfe.2835",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
         },
         {
-          "name": "Michael Seigne",
-          "orcid": ""
+          "name": "Rezaul Kabir",
+          "orcid": "0000-0003-0396-6794"
+        },
+        {
+          "name": "Thuy Ngoc Nguyen",
+          "orcid": "0000-0002-1536-9244"
         }
       ],
-      "venue": "Open Research Europe",
+      "venue": "International Journal of Finance & Economics",
       "type": "article",
-      "cited_by_count": 7,
+      "cited_by_count": 12,
       "is_open_access": true,
-      "oa_url": "https://doi.org/10.12688/openreseurope.16436.1",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ijfe.2835",
       "concepts": [
-        "Financial economics",
-        "Behavioral economics",
-        "Capital asset pricing model",
-        "Stock market",
+        "Equity crowdfunding",
+        "Equity (law)",
+        "Quality (philosophy)",
+        "Information quality",
         "Economics"
       ],
       "team_authors": [
-        "Joerg Osterrieder"
-      ]
+        "Xiaohong Huang"
+      ],
+      "ml_finance_relevant": false
     },
     {
       "id": "https://openalex.org/W4387232416",
@@ -2336,7 +2545,7 @@
           "orcid": "0000-0002-4920-7462"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -2346,7 +2555,7 @@
       ],
       "venue": "Finance research letters",
       "type": "article",
-      "cited_by_count": 7,
+      "cited_by_count": 10,
       "is_open_access": true,
       "oa_url": "https://www.sciencedirect.com/science/article/pii/S1544612323009212",
       "concepts": [
@@ -2368,13 +2577,13 @@
       "doi": "10.2139/ssrn.4349078",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 6,
+      "cited_by_count": 8,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.2139/ssrn.4349078",
       "concepts": [
@@ -2389,13 +2598,110 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4321614542",
+      "title": "Digital Finance: Reaching New Frontiers",
+      "year": 2023,
+      "doi": "10.12688/openreseurope.15386.1",
+      "authors": [
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        },
+        {
+          "name": "Branka Hadji Misheva",
+          "orcid": "0000-0001-7020-3469"
+        },
+        {
+          "name": "Marcos Machado",
+          "orcid": "0000-0003-1056-2368"
+        }
+      ],
+      "venue": "Open Research Europe",
+      "type": "article",
+      "cited_by_count": 7,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.12688/openreseurope.15386.1",
+      "concepts": [
+        "Finance",
+        "European union",
+        "Access to finance",
+        "Geography of finance",
+        "Financial services"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4387577844",
+      "title": "Unraveling market mysteries: a comprehensive review of financial anomalies and puzzles",
+      "year": 2023,
+      "doi": "10.12688/openreseurope.16436.1",
+      "authors": [
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        },
+        {
+          "name": "Michael Seigne",
+          "orcid": ""
+        }
+      ],
+      "venue": "Open Research Europe",
+      "type": "article",
+      "cited_by_count": 6,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.12688/openreseurope.16436.1",
+      "concepts": [
+        "Financial economics",
+        "Behavioral economics",
+        "Capital asset pricing model",
+        "Stock market",
+        "Economics"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4384918655",
+      "title": "The Great Deception: A Comprehensive Study of Execution Strategies in Corporate Share Buy-Backs",
+      "year": 2023,
+      "doi": "10.48550/arxiv.2307.09617",
+      "authors": [
+        {
+          "name": "Michael Seigne",
+          "orcid": ""
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        }
+      ],
+      "venue": "RePEc: Research Papers in Economics",
+      "type": "preprint",
+      "cited_by_count": 5,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2307.09617",
+      "concepts": [
+        "Transparency (behavior)",
+        "Business",
+        "Deception",
+        "Capital market",
+        "Competitor analysis"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ]
+    },
+    {
       "id": "https://openalex.org/W4385793067",
       "title": "The Mysteries of Share Buyback Execution: Trading Anomalies, Benchmarks, and Psychological Misconceptions",
       "year": 2023,
       "doi": "10.2139/ssrn.4511382",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -2405,7 +2711,7 @@
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 4,
+      "cited_by_count": 5,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.2139/ssrn.4511382",
       "concepts": [
@@ -2420,41 +2726,13 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4386077763",
-      "title": "Examining Share Repurchase Executions: Insights and Synthesis from the Existing Literature",
-      "year": 2023,
-      "doi": "10.2139/ssrn.4548038",
-      "authors": [
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 4,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4548038",
-      "concepts": [
-        "Business",
-        "Share repurchase",
-        "Benchmark (surveying)",
-        "Field (mathematics)",
-        "Marketing"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
       "id": "https://openalex.org/W4388901089",
       "title": "An Overview - Stress Test Designs for the Evaluation of AI and ML Models Under Shifting Financial Conditions to Improve the Robustness of Models",
       "year": 2023,
       "doi": "10.2139/ssrn.4634266",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -2484,7 +2762,7 @@
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 4,
+      "cited_by_count": 5,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.2139/ssrn.4634266",
       "concepts": [
@@ -2499,62 +2777,31 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4388685694",
-      "title": "A Hypothesis on Good Practices for AI-based Systems for Financial Time Series Forecasting: Towards Domain-Driven XAI Methods",
+      "id": "https://openalex.org/W4388523841",
+      "title": "Examining share repurchase executions: insights and synthesis from the existing literature",
       "year": 2023,
-      "doi": "10.48550/arxiv.2311.07513",
+      "doi": "10.3389/fams.2023.1265254",
       "authors": [
         {
-          "name": "Branka Hadji Misheva",
-          "orcid": "0000-0001-7020-3469"
-        },
-        {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
-        }
-      ],
-      "venue": "RePEc: Research Papers in Economics",
-      "type": "preprint",
-      "cited_by_count": 3,
-      "is_open_access": true,
-      "oa_url": "https://arxiv.org/pdf/2311.07513",
-      "concepts": [
-        "Interpretability",
-        "Transparency (behavior)",
-        "Computer science",
-        "Financial services",
-        "Context (archaeology)"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4384918655",
-      "title": "The Great Deception: A Comprehensive Study of Execution Strategies in Corporate Share Buy-Backs",
-      "year": 2023,
-      "doi": "10.48550/arxiv.2307.09617",
-      "authors": [
+        },
         {
           "name": "Michael Seigne",
           "orcid": ""
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
         }
       ],
-      "venue": "RePEc: Research Papers in Economics",
-      "type": "preprint",
-      "cited_by_count": 3,
+      "venue": "Frontiers in Applied Mathematics and Statistics",
+      "type": "article",
+      "cited_by_count": 4,
       "is_open_access": true,
-      "oa_url": "https://arxiv.org/pdf/2307.09617",
+      "oa_url": "https://public-pages-files-2025.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2023.1265254/pdf",
       "concepts": [
-        "Transparency (behavior)",
+        "Share repurchase",
+        "Benchmark (surveying)",
         "Business",
-        "Deception",
-        "Capital market",
-        "Competitor analysis"
+        "Market share",
+        "Field (mathematics)"
       ],
       "team_authors": [
         "Joerg Osterrieder"
@@ -2567,7 +2814,7 @@
       "doi": "10.2139/ssrn.4317520",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -2585,7 +2832,7 @@
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 2,
+      "cited_by_count": 4,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.2139/ssrn.4317520",
       "concepts": [
@@ -2601,36 +2848,27 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4381111168",
-      "title": "Navigating the ESG Landscape: Constructing a Robust and Reliable Scoring Engine",
+      "id": "https://openalex.org/W4389711970",
+      "title": "Machine Learning for Asset Management",
       "year": 2023,
-      "doi": "10.2139/ssrn.4475651",
+      "doi": "10.2139/ssrn.4638186",
       "authors": [
         {
-          "name": "Yiting Liu",
-          "orcid": "0009-0006-9554-8205"
-        },
-        {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Branka Hadji Misheva",
-          "orcid": "0000-0001-7020-3469"
-        },
-        {
-          "name": "Lennart John Baals",
-          "orcid": "0000-0002-7737-9675"
         }
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 2,
+      "cited_by_count": 3,
       "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4475651",
+      "oa_url": "https://doi.org/10.2139/ssrn.4638186",
       "concepts": [
+        "Asset management",
+        "Asset (computer security)",
+        "Business",
         "Computer science",
-        "Business"
+        "Artificial intelligence"
       ],
       "team_authors": [
         "Joerg Osterrieder"
@@ -2638,13 +2876,13 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4388523841",
-      "title": "Examining share repurchase executions: insights and synthesis from the existing literature",
+      "id": "https://openalex.org/W4385447887",
+      "title": "A Free Lunch Hypothesis for Share Buybacks",
       "year": 2023,
-      "doi": "10.3389/fams.2023.1265254",
+      "doi": "10.2139/ssrn.4526098",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -2652,52 +2890,182 @@
           "orcid": ""
         }
       ],
-      "venue": "Frontiers in Applied Mathematics and Statistics",
-      "type": "article",
-      "cited_by_count": 1,
+      "venue": "SSRN Electronic Journal",
+      "type": "preprint",
+      "cited_by_count": 2,
       "is_open_access": true,
-      "oa_url": "https://public-pages-files-2025.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2023.1265254/pdf",
+      "oa_url": "https://doi.org/10.2139/ssrn.4526098",
       "concepts": [
-        "Share repurchase",
-        "Benchmark (surveying)",
         "Business",
-        "Market share",
-        "Field (mathematics)"
+        "Monetary economics",
+        "Free riding",
+        "Economics",
+        "Microeconomics"
       ],
       "team_authors": [
         "Joerg Osterrieder"
-      ]
+      ],
+      "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4388294010",
-      "title": "Share buybacks: a theoretical exploration of genetic algorithms and mathematical optionality",
+      "id": "https://openalex.org/W4385789910",
+      "title": "Rethinking Share Buyback Execution: Insights into Temporal Optionality and Empirical Anomalies",
       "year": 2023,
-      "doi": "10.3389/frai.2023.1276804",
+      "doi": "10.2139/ssrn.4539559",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        },
+        {
+          "name": "Michael Seigne",
+          "orcid": ""
+        }
+      ],
+      "venue": "SSRN Electronic Journal",
+      "type": "preprint",
+      "cited_by_count": 2,
+      "is_open_access": true,
+      "oa_url": "http://dx.doi.org/10.2139/ssrn.4539559",
+      "concepts": [
+        "Empirical research",
+        "Computer science",
+        "Business",
+        "Econometrics",
+        "Economics"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ],
+      "ml_finance_relevant": false
+    },
+    {
+      "id": "https://openalex.org/W4385789912",
+      "title": "Navigating Share Buyback Programs: A Genetic Algorithm Approach to Outperform the Buyback Benchmark",
+      "year": 2023,
+      "doi": "10.2139/ssrn.4539469",
+      "authors": [
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        },
+        {
+          "name": "Michael Seigne",
+          "orcid": ""
+        }
+      ],
+      "venue": "SSRN Electronic Journal",
+      "type": "preprint",
+      "cited_by_count": 2,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.2139/ssrn.4539469",
+      "concepts": [
+        "Benchmark (surveying)",
+        "Genetic algorithm",
+        "Computer science",
+        "Algorithm",
+        "Finance"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ],
+      "ml_finance_relevant": false
+    },
+    {
+      "id": "https://openalex.org/W4385896028",
+      "title": "A Free Lunch for Share Buybacks",
+      "year": 2023,
+      "doi": "10.2139/ssrn.4539767",
+      "authors": [
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        },
+        {
+          "name": "Michael Seigne",
+          "orcid": ""
+        }
+      ],
+      "venue": "SSRN Electronic Journal",
+      "type": "preprint",
+      "cited_by_count": 2,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.2139/ssrn.4539767",
+      "concepts": [
+        "Business",
+        "Monetary economics",
+        "Advertising",
+        "Economics",
+        "Commerce"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ],
+      "ml_finance_relevant": false
+    },
+    {
+      "id": "https://openalex.org/W4386108729",
+      "title": "The Hidden Impact of the SEC's Share Repurchasing Disclosure Modernization on Corporate Governance",
+      "year": 2023,
+      "doi": "10.2139/ssrn.4537835",
+      "authors": [
+        {
+          "name": "Michael Seigne",
+          "orcid": ""
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
-      "venue": "Frontiers in Artificial Intelligence",
-      "type": "article",
-      "cited_by_count": 1,
+      "venue": "SSRN Electronic Journal",
+      "type": "preprint",
+      "cited_by_count": 2,
       "is_open_access": true,
-      "oa_url": "https://public-pages-files-2025.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2023.1276804/pdf",
+      "oa_url": "https://doi.org/10.2139/ssrn.4537835",
       "concepts": [
-        "Perspective (graphical)",
-        "Set (abstract data type)",
-        "Computer science",
-        "Genetic algorithm",
-        "Artificial intelligence"
+        "Corporate governance",
+        "Business",
+        "Accounting",
+        "Modernization theory",
+        "Financial system"
       ],
       "team_authors": [
         "Joerg Osterrieder"
-      ]
+      ],
+      "ml_finance_relevant": false
+    },
+    {
+      "id": "https://openalex.org/W4319997715",
+      "title": "A Primer on Narrative Finance",
+      "year": 2023,
+      "doi": "10.2139/ssrn.4324860",
+      "authors": [
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        }
+      ],
+      "venue": "SSRN Electronic Journal",
+      "type": "preprint",
+      "cited_by_count": 1,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.2139/ssrn.4324860",
+      "concepts": [
+        "Narrative",
+        "Primer (cosmetics)",
+        "Finance",
+        "Business",
+        "Linguistics"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ],
+      "ml_finance_relevant": false
     },
     {
       "id": "https://openalex.org/W4367460746",
-      "title": "Enterprise Applications, Markets and Services in the Finance Industry",
+      "title": "Enterprise Applications, Markets and Services in the Finance Industry: 11th International Workshop, FinanceCom 2022, Twente, The Netherlands, August 23–24, 2022, Revised Selected Papers",
       "year": 2023,
       "doi": "10.1007/978-3-031-31671-5",
       "authors": [
@@ -2706,7 +3074,7 @@
           "orcid": "0000-0002-3042-1450"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -2753,7 +3121,7 @@
           "orcid": ""
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -2775,166 +3143,13 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4385247723",
-      "title": "Examining Share Repurchase Executions: Insights and Synthesis from the Existing Literature",
-      "year": 2023,
-      "doi": "10.2139/ssrn.4512729",
-      "authors": [
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Michael Seigne",
-          "orcid": ""
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 1,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4512729",
-      "concepts": [
-        "Business",
-        "Share repurchase",
-        "Computer science",
-        "Finance",
-        "Corporate governance"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
-      "id": "https://openalex.org/W4385447887",
-      "title": "A Free Lunch Hypothesis for Share Buybacks",
-      "year": 2023,
-      "doi": "10.2139/ssrn.4526098",
-      "authors": [
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Michael Seigne",
-          "orcid": ""
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 1,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4526098",
-      "concepts": [
-        "Business",
-        "Monetary economics",
-        "Free riding",
-        "Economics",
-        "Microeconomics"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
-      "id": "https://openalex.org/W4385789910",
-      "title": "Rethinking Share Buyback Execution: Insights into Temporal Optionality and Empirical Anomalies",
-      "year": 2023,
-      "doi": "10.2139/ssrn.4539559",
-      "authors": [
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Michael Seigne",
-          "orcid": ""
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 1,
-      "is_open_access": true,
-      "oa_url": "http://dx.doi.org/10.2139/ssrn.4539559",
-      "concepts": [
-        "Empirical research",
-        "Computer science",
-        "Business",
-        "Econometrics",
-        "Economics"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
-      "id": "https://openalex.org/W4385789912",
-      "title": "Navigating Share Buyback Programs: A Genetic Algorithm Approach to Outperform the Buyback Benchmark",
-      "year": 2023,
-      "doi": "10.2139/ssrn.4539469",
-      "authors": [
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Michael Seigne",
-          "orcid": ""
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 1,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4539469",
-      "concepts": [
-        "Benchmark (surveying)",
-        "Genetic algorithm",
-        "Computer science",
-        "Algorithm",
-        "Finance"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
-      "id": "https://openalex.org/W4385790115",
-      "title": "Share Buybacks: A Theoretical Exploration of Genetic Algorithms and Mathematical Optionality",
-      "year": 2023,
-      "doi": "10.2139/ssrn.4539768",
-      "authors": [
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 1,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4539768",
-      "concepts": [
-        "Computer science",
-        "Algorithm"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
       "id": "https://openalex.org/W4385790464",
       "title": "Temporal Optionality in Share Buyback Execution: An Empirical Anomaly and Value Optimization Approach",
       "year": 2023,
       "doi": "10.2139/ssrn.4525781",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -2960,124 +3175,83 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4385896028",
-      "title": "A Free Lunch for Share Buybacks",
+      "id": "https://openalex.org/W4416312385",
+      "title": "Deep Reinforcement Learning",
       "year": 2023,
-      "doi": "10.2139/ssrn.4539767",
+      "doi": "10.24818/ida-cl/2023.171",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
+          "name": "Branka Hadji Misheva",
+          "orcid": "0000-0001-7020-3469"
         },
         {
-          "name": "Michael Seigne",
-          "orcid": ""
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
         }
       ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
+      "venue": "",
+      "type": "other",
       "cited_by_count": 1,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4539767",
-      "concepts": [
-        "Business",
-        "Monetary economics",
-        "Advertising",
-        "Economics",
-        "Commerce"
-      ],
+      "is_open_access": false,
+      "oa_url": null,
+      "concepts": [],
       "team_authors": [
         "Joerg Osterrieder"
       ],
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4386108729",
-      "title": "The Hidden Impact of the SEC's Share Repurchasing Disclosure Modernization on Corporate Governance",
+      "id": "https://openalex.org/W4416313042",
+      "title": "Generative Adversarial Networks",
       "year": 2023,
-      "doi": "10.2139/ssrn.4537835",
+      "doi": "10.24818/ida-cl/2023.172",
       "authors": [
         {
-          "name": "Michael Seigne",
-          "orcid": ""
+          "name": "Branka Hadji Misheva",
+          "orcid": "0000-0001-7020-3469"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
+      "venue": "",
+      "type": "other",
       "cited_by_count": 1,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4537835",
-      "concepts": [
-        "Corporate governance",
-        "Business",
-        "Accounting",
-        "Modernization theory",
-        "Financial system"
-      ],
+      "is_open_access": false,
+      "oa_url": null,
+      "concepts": [],
       "team_authors": [
         "Joerg Osterrieder"
       ],
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4389711970",
-      "title": "Machine Learning for Asset Management",
+      "id": "https://openalex.org/W4388294010",
+      "title": "Share buybacks: a theoretical exploration of genetic algorithms and mathematical optionality",
       "year": 2023,
-      "doi": "10.2139/ssrn.4638186",
+      "doi": "10.3389/frai.2023.1276804",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 1,
+      "venue": "Frontiers in Artificial Intelligence",
+      "type": "article",
+      "cited_by_count": 0,
       "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4638186",
+      "oa_url": "https://public-pages-files-2025.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2023.1276804/pdf",
       "concepts": [
-        "Asset management",
-        "Asset (computer security)",
-        "Business",
+        "Perspective (graphical)",
+        "Set (abstract data type)",
         "Computer science",
+        "Genetic algorithm",
         "Artificial intelligence"
       ],
       "team_authors": [
         "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
-      "id": "https://openalex.org/W4386692773",
-      "title": "Learning Deep News Sentiment Representations for Macro Finance. Preprint. Please see the open access version at Digital Finance (2024). Available at https://doi.org/10.1007/s42521-024-00107-2",
-      "year": 2023,
-      "doi": "10.2139/ssrn.4556860",
-      "authors": [
-        {
-          "name": "Axel Groß-Klußmann",
-          "orcid": ""
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 1,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4556860",
-      "concepts": [
-        "Macro",
-        "Sentiment analysis",
-        "Data science",
-        "Artificial intelligence",
-        "Computer science"
-      ],
-      "team_authors": [
-        "Axel Gross-Klussmann"
-      ],
-      "ml_finance_relevant": false
+      ]
     },
     {
       "id": "https://openalex.org/W4313702924",
@@ -3086,7 +3260,7 @@
       "doi": "10.2139/ssrn.4316960",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -3114,7 +3288,7 @@
       "doi": "10.2139/ssrn.4348941",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -3136,41 +3310,13 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4319997715",
-      "title": "A Primer on Narrative Finance",
-      "year": 2023,
-      "doi": "10.2139/ssrn.4324860",
-      "authors": [
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 0,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4324860",
-      "concepts": [
-        "Narrative",
-        "Primer (cosmetics)",
-        "Finance",
-        "Business",
-        "Linguistics"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
       "id": "https://openalex.org/W4367358330",
       "title": "The Art of Portfolio Management - Lecture Notes",
       "year": 2023,
       "doi": "10.2139/ssrn.4420127",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -3197,7 +3343,7 @@
       "doi": "10.2139/ssrn.4526100",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -3220,109 +3366,6 @@
       "team_authors": [
         "Joerg Osterrieder"
       ]
-    },
-    {
-      "id": "https://openalex.org/W4385793050",
-      "title": "Rethinking Share Buyback Execution: Insights into Temporal Optionality and Empirical Anomalies",
-      "year": 2023,
-      "doi": "10.2139/ssrn.4525779",
-      "authors": [
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Michael Seigne",
-          "orcid": ""
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 0,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4525779",
-      "concepts": [
-        "Computer science",
-        "Business",
-        "Econometrics",
-        "Economics"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
-      "id": "https://openalex.org/W4386186193",
-      "title": "Leveraging Network Topology for Credit Risk Assessment in P2p Lending: A Comparative Study Under the Lens of Machine Learning",
-      "year": 2023,
-      "doi": "10.2139/ssrn.4550985",
-      "authors": [
-        {
-          "name": "Lennart John Baals",
-          "orcid": "0000-0002-7737-9675"
-        },
-        {
-          "name": "Yiting Liu",
-          "orcid": "0009-0006-9554-8205"
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Branka Hadji Misheva",
-          "orcid": "0000-0001-7020-3469"
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 0,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4550985",
-      "concepts": [
-        "Computer science",
-        "Lens (geology)",
-        "Through-the-lens metering",
-        "Network topology",
-        "Topology (electrical circuits)"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
-      "id": "https://openalex.org/W4388671222",
-      "title": "Temporal Optionality in Share Buyback Execution: An Empirical Anomaly and Value Optimization Approach",
-      "year": 2023,
-      "doi": "10.2139/ssrn.4625594",
-      "authors": [
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Michael Seigne",
-          "orcid": ""
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 0,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.4625594",
-      "concepts": [
-        "Anomaly (physics)",
-        "Value (mathematics)",
-        "Computer science",
-        "Empirical research",
-        "Econometrics"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
     },
     {
       "id": "https://openalex.org/W4389104312",
@@ -3355,7 +3398,7 @@
           "orcid": "0000-0003-3442-9342"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -3385,65 +3428,13 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4416312385",
-      "title": "Deep Reinforcement Learning",
-      "year": 2023,
-      "doi": "10.24818/ida-cl/2023.171",
-      "authors": [
-        {
-          "name": "Branka Hadji Misheva",
-          "orcid": "0000-0001-7020-3469"
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        }
-      ],
-      "venue": "",
-      "type": "other",
-      "cited_by_count": 0,
-      "is_open_access": false,
-      "oa_url": null,
-      "concepts": [],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
-      "id": "https://openalex.org/W4416313042",
-      "title": "Generative Adversarial Networks",
-      "year": 2023,
-      "doi": "10.24818/ida-cl/2023.172",
-      "authors": [
-        {
-          "name": "Branka Hadji Misheva",
-          "orcid": "0000-0001-7020-3469"
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        }
-      ],
-      "venue": "",
-      "type": "other",
-      "cited_by_count": 0,
-      "is_open_access": false,
-      "oa_url": null,
-      "concepts": [],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
-    },
-    {
       "id": "https://openalex.org/W4416313087",
       "title": "Asset Management",
       "year": 2023,
       "doi": "10.24818/ida-cl/2023.174",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -3469,7 +3460,7 @@
           "orcid": "0000-0001-7020-3469"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -3495,7 +3486,7 @@
           "orcid": "0000-0001-7020-3469"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -3521,13 +3512,13 @@
           "orcid": "0009-0008-5124-604X"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "Frontiers in Artificial Intelligence",
       "type": "editorial",
-      "cited_by_count": 3,
+      "cited_by_count": 7,
       "is_open_access": true,
       "oa_url": "https://www.frontiersin.org/articles/10.3389/frai.2022.1007074/pdf",
       "concepts": [
@@ -3543,35 +3534,31 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4321614542",
-      "title": "Digital Finance - Reaching New Frontiers",
+      "id": "https://openalex.org/W4292121323",
+      "title": "The Efficient Market Hypothesis for Bitcoin in the context of neural networks",
       "year": 2022,
-      "doi": "10.12688/openreseurope.15386.1",
+      "doi": "10.48550/arxiv.2208.07254",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Mike Kraehenbuehl",
+          "orcid": ""
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Branka Hadji Misheva",
-          "orcid": "0000-0001-7020-3469"
-        },
-        {
-          "name": "Marcos Machado",
-          "orcid": "0000-0003-1056-2368"
         }
       ],
-      "venue": "Open Research Europe",
-      "type": "article",
-      "cited_by_count": 2,
+      "venue": "RePEc: Research Papers in Economics",
+      "type": "preprint",
+      "cited_by_count": 4,
       "is_open_access": true,
-      "oa_url": "https://doi.org/10.12688/openreseurope.15386.1",
+      "oa_url": "https://arxiv.org/pdf/2208.07254",
       "concepts": [
-        "Finance",
-        "European union",
-        "Access to finance",
-        "Geography of finance",
-        "Financial services"
+        "Artificial neural network",
+        "Cryptocurrency",
+        "Feature (linguistics)",
+        "Context (archaeology)",
+        "Stock market"
       ],
       "team_authors": [
         "Joerg Osterrieder"
@@ -3588,13 +3575,13 @@
           "orcid": ""
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "RePEc: Research Papers in Economics",
       "type": "preprint",
-      "cited_by_count": 0,
+      "cited_by_count": 3,
       "is_open_access": true,
       "oa_url": "https://arxiv.org/pdf/2209.14532",
       "concepts": [
@@ -3609,13 +3596,48 @@
       ]
     },
     {
+      "id": "https://openalex.org/W4292122205",
+      "title": "AI for trading strategies",
+      "year": 2022,
+      "doi": "10.48550/arxiv.2208.07168",
+      "authors": [
+        {
+          "name": "Danijel Jevtic",
+          "orcid": ""
+        },
+        {
+          "name": "Romain Deleze",
+          "orcid": ""
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        }
+      ],
+      "venue": "RePEc: Research Papers in Economics",
+      "type": "preprint",
+      "cited_by_count": 3,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2208.07168",
+      "concepts": [
+        "Trading strategy",
+        "Random forest",
+        "Support vector machine",
+        "Volatility (finance)",
+        "Robustness (evolution)"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ]
+    },
+    {
       "id": "https://openalex.org/W4294275952",
       "title": "Discussion on: “Programmable money: next generation blockchain based conditional payments” by Ingo Weber and Mark Staples",
       "year": 2022,
       "doi": "10.1007/s42521-022-00063-9",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -3637,101 +3659,91 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W4283706217",
-      "title": "High-Frequency Causality in the VIX Index and its derivatives: Empirical Evidence",
-      "year": 2022,
-      "doi": "10.48550/arxiv.2206.13138",
+      "id": "https://openalex.org/W4287319433",
+      "title": "Explainable AI in Credit Risk Management",
+      "year": 2021,
+      "doi": null,
       "authors": [
         {
-          "name": "Kia Farokhnia",
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        },
+        {
+          "name": "Branka Hadji Misheva",
+          "orcid": "0000-0001-7020-3469"
+        },
+        {
+          "name": "Ali Hirsa",
+          "orcid": "0000-0001-8931-2163"
+        },
+        {
+          "name": "Kulkarni, Onkar",
           "orcid": ""
         },
         {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
+          "name": "Stephen Fung Lin",
+          "orcid": ""
         }
       ],
-      "venue": "ARBOR - Bern University of Applied Sciences Repository",
+      "venue": "University of Twente Research Information",
       "type": "preprint",
-      "cited_by_count": 0,
+      "cited_by_count": 119,
       "is_open_access": true,
-      "oa_url": "https://arbor.bfh.ch/17430/",
+      "oa_url": "https://research.utwente.nl/en/publications/c01c619f-b3d8-4513-8c4e-e046defdc322",
       "concepts": [
-        "Econometrics",
-        "Volatility (finance)",
-        "Economics",
-        "Forward volatility",
-        "Index (typography)"
+        "Computer science",
+        "Transparency (behavior)",
+        "Financial services",
+        "Artificial intelligence",
+        "State (computer science)"
       ],
       "team_authors": [
         "Joerg Osterrieder"
       ]
     },
     {
-      "id": "https://openalex.org/W4292122205",
-      "title": "AI for trading strategies",
-      "year": 2022,
-      "doi": "10.48550/arxiv.2208.07168",
+      "id": "https://openalex.org/W3159642464",
+      "title": "Explaining Donation Behavior in Medical Crowdfunding in Social Media",
+      "year": 2021,
+      "doi": "10.1177/21582440211014520",
       "authors": [
         {
-          "name": "Danijel Jevtic",
-          "orcid": ""
+          "name": "Zhengwei Huang",
+          "orcid": "0000-0002-9914-1254"
         },
         {
-          "name": "Romain Deleze",
-          "orcid": ""
+          "name": "Jing Ouyang",
+          "orcid": "0000-0002-0335-2103"
         },
         {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
+        },
+        {
+          "name": "Yanni Yang",
+          "orcid": "0000-0002-3878-9989"
+        },
+        {
+          "name": "Ling Lin",
+          "orcid": "0000-0001-6842-1408"
         }
       ],
-      "venue": "RePEc: Research Papers in Economics",
-      "type": "preprint",
-      "cited_by_count": 0,
+      "venue": "SAGE Open",
+      "type": "article",
+      "cited_by_count": 42,
       "is_open_access": true,
-      "oa_url": "https://arxiv.org/pdf/2208.07168",
+      "oa_url": "https://doi.org/10.1177/21582440211014520",
       "concepts": [
-        "Trading strategy",
-        "Random forest",
-        "Support vector machine",
-        "Volatility (finance)",
-        "Robustness (evolution)"
+        "Donation",
+        "Reciprocity (cultural anthropology)",
+        "Social media",
+        "Affect (linguistics)",
+        "Social psychology"
       ],
       "team_authors": [
-        "Joerg Osterrieder"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W4292121323",
-      "title": "The Efficient Market Hypothesis for Bitcoin in the context of neural networks",
-      "year": 2022,
-      "doi": "10.48550/arxiv.2208.07254",
-      "authors": [
-        {
-          "name": "Mike Kraehenbuehl",
-          "orcid": ""
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        }
+        "Xiaohong Huang"
       ],
-      "venue": "RePEc: Research Papers in Economics",
-      "type": "preprint",
-      "cited_by_count": 0,
-      "is_open_access": true,
-      "oa_url": "https://arxiv.org/pdf/2208.07254",
-      "concepts": [
-        "Artificial neural network",
-        "Cryptocurrency",
-        "Feature (linguistics)",
-        "Context (archaeology)",
-        "Stock market"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ]
+      "ml_finance_relevant": false
     },
     {
       "id": "https://openalex.org/W4200133817",
@@ -3756,13 +3768,13 @@
           "orcid": "0000-0002-1948-7432"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "Frontiers in Artificial Intelligence",
       "type": "article",
-      "cited_by_count": 9,
+      "cited_by_count": 27,
       "is_open_access": true,
       "oa_url": "https://www.frontiersin.org/articles/10.3389/frai.2021.794996/pdf",
       "concepts": [
@@ -3775,43 +3787,78 @@
       ]
     },
     {
-      "id": "https://openalex.org/W4287319433",
-      "title": "Explainable AI in Credit Risk Management",
+      "id": "https://openalex.org/W3175484143",
+      "title": "Deep Reinforcement Learning on a Multi-Asset Environment for Trading",
       "year": 2021,
-      "doi": "10.48550/arxiv.2103.00949",
+      "doi": "10.2139/ssrn.3867800",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
+          "name": "Ali Hirsa",
+          "orcid": "0000-0001-8931-2163"
         },
         {
           "name": "Branka Hadji Misheva",
           "orcid": "0000-0001-7020-3469"
         },
         {
-          "name": "Ali Hirsa",
-          "orcid": "0000-0001-8931-2163"
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
         },
         {
-          "name": "Kulkarni, Onkar",
-          "orcid": ""
-        },
-        {
-          "name": "Stephen Fung Lin",
-          "orcid": ""
+          "name": "Jan-Alexander Posth",
+          "orcid": "0000-0002-5898-0676"
         }
       ],
-      "venue": "University of Twente Research Information",
+      "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 8,
+      "cited_by_count": 17,
       "is_open_access": true,
-      "oa_url": "https://research.utwente.nl/en/publications/c01c619f-b3d8-4513-8c4e-e046defdc322",
+      "oa_url": "https://doi.org/10.2139/ssrn.3867800",
+      "concepts": [
+        "Reinforcement learning",
+        "Futures contract",
+        "Volatility (finance)",
+        "Trading strategy",
+        "Benchmark (surveying)"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3177703093",
+      "title": "Wasserstein GAN: Deep Generation applied on Bitcoins financial time series",
+      "year": 2021,
+      "doi": "10.48550/arxiv.2107.06008",
+      "authors": [
+        {
+          "name": "Samuel Rikli",
+          "orcid": ""
+        },
+        {
+          "name": "Bigler Daniel Nico",
+          "orcid": ""
+        },
+        {
+          "name": "Moritz Pfenninger",
+          "orcid": ""
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        }
+      ],
+      "venue": "arXiv",
+      "type": "preprint",
+      "cited_by_count": 14,
+      "is_open_access": true,
+      "oa_url": "https://arxiv.org/pdf/2107.06008",
       "concepts": [
         "Computer science",
-        "Transparency (behavior)",
-        "Financial services",
-        "Artificial intelligence",
-        "State (computer science)"
+        "Overfitting",
+        "Volatility (finance)",
+        "Discriminator",
+        "Series (stratigraphy)"
       ],
       "team_authors": [
         "Joerg Osterrieder"
@@ -3832,7 +3879,7 @@
           "orcid": "0000-0001-7020-3469"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -3854,9 +3901,9 @@
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 6,
+      "cited_by_count": 11,
       "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.3796351",
+      "oa_url": "https://arxiv.org/pdf/2102.02119",
       "concepts": [
         "Index (typography)",
         "Replicate",
@@ -3876,18 +3923,18 @@
       "authors": [
         {
           "name": "Jan-Alexander Posth",
-          "orcid": "0000-0002-5898-0676"
+          "orcid": ""
         },
         {
           "name": "Piotr Kotlarz",
-          "orcid": "0000-0003-1652-5082"
+          "orcid": "0000-0001-5004-2928"
         },
         {
           "name": "Branka Hadji Misheva",
-          "orcid": "0000-0001-7020-3469"
+          "orcid": ""
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -3897,7 +3944,7 @@
       ],
       "venue": "Frontiers in Artificial Intelligence",
       "type": "article",
-      "cited_by_count": 5,
+      "cited_by_count": 9,
       "is_open_access": true,
       "oa_url": "https://www.frontiersin.org/articles/10.3389/frai.2021.668465/pdf",
       "concepts": [
@@ -3906,45 +3953,6 @@
         "Computational finance",
         "Prediction market",
         "Stock (firearms)"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3177703093",
-      "title": "Wasserstein GAN: Deep Generation applied on Bitcoins financial time series",
-      "year": 2021,
-      "doi": "10.48550/arxiv.2107.06008",
-      "authors": [
-        {
-          "name": "Samuel Rikli",
-          "orcid": ""
-        },
-        {
-          "name": "Nico, Bigler Daniel",
-          "orcid": ""
-        },
-        {
-          "name": "Moritz Pfenninger",
-          "orcid": ""
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        }
-      ],
-      "venue": "arXiv (Cornell University)",
-      "type": "preprint",
-      "cited_by_count": 4,
-      "is_open_access": true,
-      "oa_url": "https://arxiv.org/pdf/2107.06008",
-      "concepts": [
-        "Computer science",
-        "Overfitting",
-        "Volatility (finance)",
-        "Discriminator",
-        "Series (stratigraphy)"
       ],
       "team_authors": [
         "Joerg Osterrieder"
@@ -3961,13 +3969,13 @@
           "orcid": ""
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 2,
+      "cited_by_count": 1,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.2139/ssrn.3898792",
       "concepts": [
@@ -4000,13 +4008,13 @@
           "orcid": ""
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 2,
+      "cited_by_count": 1,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.2139/ssrn.3885659",
       "concepts": [
@@ -4021,91 +4029,49 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3168060176",
-      "title": "Deep reinforcement learning on a multi-asset environment for trading",
-      "year": 2021,
-      "doi": "10.21256/zhaw-22850",
+      "id": "https://openalex.org/W3006933939",
+      "title": "Does the financial crisis change the effect of financing on investment? Evidence from private SMEs",
+      "year": 2020,
+      "doi": "10.1016/j.jbusres.2020.01.063",
       "authors": [
         {
-          "name": "Ali Hirsa",
-          "orcid": "0000-0001-8931-2163"
+          "name": "S.M. Zubair",
+          "orcid": ""
         },
         {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
+          "name": "Rezaul Kabir",
+          "orcid": "0000-0003-0396-6794"
         },
         {
-          "name": "Branka Hadji Misheva",
-          "orcid": "0000-0001-7020-3469"
-        },
-        {
-          "name": "Jan-Alexander Posth",
-          "orcid": "0000-0002-5898-0676"
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
         }
       ],
-      "venue": "arXiv (Cornell University)",
-      "type": "preprint",
-      "cited_by_count": 0,
+      "venue": "Journal of Business Research",
+      "type": "article",
+      "cited_by_count": 184,
       "is_open_access": true,
-      "oa_url": "https://arxiv.org/pdf/2106.08437",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0148296320300758?via%3Dihub",
       "concepts": [
-        "Reinforcement learning",
-        "Futures contract",
-        "Volatility (finance)",
-        "Trading strategy",
-        "Benchmark (surveying)"
+        "Financial crisis",
+        "Finance",
+        "Investment (military)",
+        "Business",
+        "Financial system"
       ],
       "team_authors": [
-        "Joerg Osterrieder"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W3175484143",
-      "title": "Deep Reinforcement Learning on a Multi-Asset Environment for Trading",
-      "year": 2021,
-      "doi": "10.2139/ssrn.3867800",
-      "authors": [
-        {
-          "name": "Ali Hirsa",
-          "orcid": "0000-0001-8931-2163"
-        },
-        {
-          "name": "Branka Hadji Misheva",
-          "orcid": "0000-0001-7020-3469"
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Jan-Alexander Posth",
-          "orcid": "0000-0002-5898-0676"
-        }
+        "Xiaohong Huang"
       ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 0,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.3867800",
-      "concepts": [
-        "Reinforcement learning",
-        "Futures contract",
-        "Volatility (finance)",
-        "Trading strategy",
-        "Benchmark (surveying)"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ]
+      "ml_finance_relevant": false
     },
     {
       "id": "https://openalex.org/W2945699837",
-      "title": "Neural networks and arbitrage in the VIX",
+      "title": "Neural networks and arbitrage in the VIX: A deep learning approach for the VIX",
       "year": 2020,
       "doi": "10.1007/s42521-020-00026-y",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -4123,7 +4089,7 @@
       ],
       "venue": "Digital Finance",
       "type": "article",
-      "cited_by_count": 15,
+      "cited_by_count": 19,
       "is_open_access": true,
       "oa_url": "https://link.springer.com/content/pdf/10.1007/s42521-020-00026-y.pdf",
       "concepts": [
@@ -4138,46 +4104,38 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3135824988",
-      "title": "The Applicability of Self-Play Algorithms to Trading and Forecasting Financial Markets: A Feasibility Study",
+      "id": "https://openalex.org/W3112040975",
+      "title": "Corporate governance reform, board independence and earnings management: Evidence from Vietnam",
       "year": 2020,
-      "doi": "10.2139/ssrn.3737714",
+      "doi": null,
       "authors": [
         {
-          "name": "Piotr Kotlarz",
-          "orcid": "0000-0003-1652-5082"
+          "name": "Truc Thanh Tran",
+          "orcid": "0000-0002-2696-4196"
         },
         {
-          "name": "Branka Hadji Misheva",
-          "orcid": "0000-0001-7020-3469"
+          "name": "Rezaul Kabir",
+          "orcid": "0000-0003-0396-6794"
         },
         {
-          "name": "Jan-Alexander Posth",
-          "orcid": "0000-0002-5898-0676"
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Peter Schwendner",
-          "orcid": "0000-0001-9366-3564"
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
         }
       ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 1,
+      "venue": "University of Twente Research Information",
+      "type": "conference-paper",
+      "cited_by_count": 3,
       "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.3737714",
+      "oa_url": "https://research.utwente.nl/en/publications/e6540ceb-1df8-445d-bbb0-70be00040314",
       "concepts": [
-        "Algorithmic trading",
-        "Trading strategy",
-        "Computer science",
-        "Finance",
-        "Financial market"
+        "Corporate governance",
+        "Accounting",
+        "Business",
+        "Earnings management",
+        "Independence (probability theory)"
       ],
       "team_authors": [
-        "Joerg Osterrieder"
+        "Xiaohong Huang"
       ]
     },
     {
@@ -4187,7 +4145,7 @@
       "doi": "10.2139/ssrn.3591755",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -4226,7 +4184,7 @@
       "doi": null,
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -4270,7 +4228,7 @@
       ],
       "venue": "Expert Systems with Applications",
       "type": "article",
-      "cited_by_count": 63,
+      "cited_by_count": 83,
       "is_open_access": true,
       "oa_url": "https://www.sciencedirect.com/science/article/pii/S0957417419304270/pdf",
       "concepts": [
@@ -4282,6 +4240,41 @@
       ],
       "team_authors": [
         "Axel Gross-Klussmann"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2932344017",
+      "title": "The VIX Volatility Index - A Very Thorough Look at It",
+      "year": 2019,
+      "doi": "10.2139/ssrn.3311727",
+      "authors": [
+        {
+          "name": "Joerg Robert Osterrieder",
+          "orcid": "0000-0003-0189-8636"
+        },
+        {
+          "name": "Lars Vetter",
+          "orcid": ""
+        },
+        {
+          "name": "Kevin R&ouml;schli",
+          "orcid": ""
+        }
+      ],
+      "venue": "SSRN Electronic Journal",
+      "type": "preprint",
+      "cited_by_count": 19,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.2139/ssrn.3311727",
+      "concepts": [
+        "Volatility (finance)",
+        "Index (typography)",
+        "Economics",
+        "Financial economics",
+        "Econometrics"
+      ],
+      "team_authors": [
+        "Joerg Osterrieder"
       ]
     },
     {
@@ -4299,7 +4292,7 @@
           "orcid": "0000-0002-7120-8939"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -4313,7 +4306,7 @@
       ],
       "venue": "Frontiers in Artificial Intelligence",
       "type": "editorial",
-      "cited_by_count": 9,
+      "cited_by_count": 15,
       "is_open_access": true,
       "oa_url": "https://www.frontiersin.org/articles/10.3389/frai.2019.00025/pdf",
       "concepts": [
@@ -4326,48 +4319,13 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W2932344017",
-      "title": "The VIX Volatility Index - A Very Thorough Look at It",
-      "year": 2019,
-      "doi": "10.2139/ssrn.3311727",
-      "authors": [
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Lars Vetter",
-          "orcid": ""
-        },
-        {
-          "name": "Kevin R&ouml;schli",
-          "orcid": ""
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 7,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.3311727",
-      "concepts": [
-        "Volatility (finance)",
-        "Index (typography)",
-        "Economics",
-        "Financial economics",
-        "Econometrics"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ]
-    },
-    {
       "id": "https://openalex.org/W2987182590",
       "title": "Editorial on the Special Issue on Cryptocurrencies",
       "year": 2019,
       "doi": "10.1007/s42521-019-00015-w",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -4391,45 +4349,6 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W3125442545",
-      "title": "Neural Networks and Arbitrage in the VIX – A Deep Learning Approach for the VIX",
-      "year": 2019,
-      "doi": "10.2139/ssrn.3305686",
-      "authors": [
-        {
-          "name": "Daniel Kucharczyk",
-          "orcid": ""
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Silas Rudolf",
-          "orcid": ""
-        },
-        {
-          "name": "Daniel Wittwer",
-          "orcid": ""
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 0,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.3305686",
-      "concepts": [
-        "Arbitrage",
-        "Artificial neural network",
-        "Economics",
-        "Financial economics",
-        "Statistical arbitrage"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ]
-    },
-    {
       "id": "https://openalex.org/W3172927975",
       "title": "Machine Learning Tools for Probability of Default and Rating Downgrades of Corporate and Government Bonds",
       "year": 2019,
@@ -4440,7 +4359,7 @@
           "orcid": ""
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -4468,7 +4387,7 @@
       "doi": "10.24818/ida-ql/2019.269",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -4494,7 +4413,7 @@
       "doi": "10.24818/ida-ql/2019.263",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -4508,6 +4427,77 @@
         "Joerg Osterrieder"
       ],
       "ml_finance_relevant": false
+    },
+    {
+      "id": "https://openalex.org/W2999508778",
+      "title": "The Impact of Project and Founder Quality on Crowdfunding Success",
+      "year": 2019,
+      "doi": null,
+      "authors": [
+        {
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
+        },
+        {
+          "name": "Rezaul Kabir",
+          "orcid": "0000-0003-0396-6794"
+        },
+        {
+          "name": "Ngoc Thuy Nguyen",
+          "orcid": ""
+        }
+      ],
+      "venue": "University of Twente Research Information",
+      "type": "conference-paper",
+      "cited_by_count": 0,
+      "is_open_access": false,
+      "oa_url": null,
+      "concepts": [
+        "Equity crowdfunding",
+        "Quality (philosophy)",
+        "Business",
+        "Equity (law)",
+        "Marketing"
+      ],
+      "team_authors": [
+        "Xiaohong Huang"
+      ],
+      "ml_finance_relevant": false
+    },
+    {
+      "id": "https://openalex.org/W2790237812",
+      "title": "Government ownership and the capital structure of firms: Analysis of an institutional context from China",
+      "year": 2018,
+      "doi": "10.1016/j.cjar.2018.07.001",
+      "authors": [
+        {
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
+        },
+        {
+          "name": "Rezaul Kabir",
+          "orcid": "0000-0003-0396-6794"
+        },
+        {
+          "name": "Lingling Zhang",
+          "orcid": "0000-0002-9988-6512"
+        }
+      ],
+      "venue": "China Journal of Accounting Research",
+      "type": "article",
+      "cited_by_count": 59,
+      "is_open_access": true,
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S1755309118301345/pdf",
+      "concepts": [
+        "Leverage (statistics)",
+        "Business",
+        "Shareholder",
+        "Government (linguistics)",
+        "China"
+      ],
+      "team_authors": [
+        "Xiaohong Huang"
+      ]
     },
     {
       "id": "https://openalex.org/W2942610704",
@@ -4532,7 +4522,7 @@
           "orcid": ""
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -4542,7 +4532,7 @@
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 2,
+      "cited_by_count": 3,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.2139/ssrn.3243479",
       "concepts": [
@@ -4555,38 +4545,6 @@
       "team_authors": [
         "Joerg Osterrieder"
       ]
-    },
-    {
-      "id": "https://openalex.org/W3125539165",
-      "title": "Simulation of a Limit Order Driven Market",
-      "year": 2018,
-      "doi": "10.2139/ssrn.2984309",
-      "authors": [
-        {
-          "name": "Julian Lorenz",
-          "orcid": ""
-        },
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 1,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.2984309",
-      "concepts": [
-        "Order (exchange)",
-        "Limit (mathematics)",
-        "Economics",
-        "Business",
-        "Computer science"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
     },
     {
       "id": "https://openalex.org/W3172451439",
@@ -4603,7 +4561,7 @@
           "orcid": "0000-0003-0276-658X"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -4624,6 +4582,42 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2897283852",
+      "title": "EXPLAINING THE USE OF P2P LENDING PLATFORMS IN CHINA",
+      "year": 2018,
+      "doi": null,
+      "authors": [
+        {
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
+        },
+        {
+          "name": "Jian Jiao",
+          "orcid": ""
+        },
+        {
+          "name": "Maria‐Eugenia Iacob",
+          "orcid": "0000-0002-4004-0117"
+        }
+      ],
+      "venue": "The Journal of Internet Banking and Commerce",
+      "type": "article",
+      "cited_by_count": 0,
+      "is_open_access": true,
+      "oa_url": "http://www.icommercecentral.com/peer-reviewed/explaining-the-use-of-p2p-lending-platforms-in-china-87226.html",
+      "concepts": [
+        "Expectancy theory",
+        "Context (archaeology)",
+        "China",
+        "The Internet",
+        "Computer science"
+      ],
+      "team_authors": [
+        "Xiaohong Huang"
+      ],
+      "ml_finance_relevant": false
+    },
+    {
       "id": "https://openalex.org/W2759609844",
       "title": "GARCH Modelling of Cryptocurrencies",
       "year": 2017,
@@ -4642,13 +4636,13 @@
           "orcid": "0000-0002-0481-0372"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "Journal of risk and financial management",
       "type": "article",
-      "cited_by_count": 349,
+      "cited_by_count": 484,
       "is_open_access": true,
       "oa_url": "https://www.mdpi.com/1911-8074/10/4/17/pdf?version=1506851425",
       "concepts": [
@@ -4682,13 +4676,13 @@
           "orcid": "0000-0002-0481-0372"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "Journal of risk and financial management",
       "type": "article",
-      "cited_by_count": 195,
+      "cited_by_count": 250,
       "is_open_access": true,
       "oa_url": "https://www.mdpi.com/1911-8074/10/2/12/pdf?version=1496315652",
       "concepts": [
@@ -4709,7 +4703,7 @@
       "doi": "10.1142/s2010495217500038",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -4719,7 +4713,7 @@
       ],
       "venue": "Annals of Financial Economics",
       "type": "article",
-      "cited_by_count": 144,
+      "cited_by_count": 179,
       "is_open_access": true,
       "oa_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2867339",
       "concepts": [
@@ -4740,7 +4734,7 @@
       "doi": "10.5296/ifb.v4i1.10451",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -4754,9 +4748,9 @@
       ],
       "venue": "International Finance and Banking",
       "type": "article",
-      "cited_by_count": 57,
+      "cited_by_count": 64,
       "is_open_access": true,
-      "oa_url": "http://www.macrothink.org/journal/index.php/ifb/article/download/10451/8621",
+      "oa_url": "https://www.macrothink.org/journal/index.php/ifb/article/download/10451/8621",
       "concepts": [
         "Cryptocurrency",
         "Univariate",
@@ -4787,13 +4781,13 @@
           "orcid": "0000-0002-0481-0372"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 31,
+      "cited_by_count": 28,
       "is_open_access": true,
       "oa_url": "https://doi.org/10.2139/ssrn.3047027",
       "concepts": [
@@ -4809,39 +4803,35 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W2951335437",
-      "title": "A Statistical Analysis of Cryptocurrencies",
+      "id": "https://openalex.org/W2610476899",
+      "title": "Momentum and trend following trading strategies for currencies revisited : combining academia and industry",
       "year": 2017,
-      "doi": "10.2139/ssrn.2948315",
+      "doi": null,
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Janick Rohrbach",
+          "orcid": ""
+        },
+        {
+          "name": "Silvan Suremann",
+          "orcid": ""
+        },
+        {
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Stephen Chan",
-          "orcid": "0000-0002-2312-2137"
-        },
-        {
-          "name": "Jeffrey Chu",
-          "orcid": "0000-0003-1643-8464"
-        },
-        {
-          "name": "Saralees Nadarajah",
-          "orcid": "0000-0002-0481-0372"
         }
       ],
-      "venue": "SSRN Electronic Journal",
+      "venue": "Zürcher Hochschule für Angewandte Wissenschaften digital collection (Zurich University of Applied Sciences)",
       "type": "preprint",
-      "cited_by_count": 18,
+      "cited_by_count": 20,
       "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.2948315",
+      "oa_url": "https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID3082507_code2618281.pdf?abstractid=2949379&mirid=1",
       "concepts": [
-        "Cryptocurrency",
-        "Normal-inverse Gaussian distribution",
-        "Econometrics",
-        "Distribution (mathematics)",
-        "Normal distribution"
+        "Sharpe ratio",
+        "Trading strategy",
+        "Portfolio",
+        "Momentum (technical analysis)",
+        "Economics"
       ],
       "team_authors": [
         "Joerg Osterrieder"
@@ -4854,13 +4844,13 @@
       "doi": "10.2991/icefs-17.2017.33",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "Advances in economics, business and management research/Advances in Economics, Business and Management Research",
       "type": "conference-paper",
-      "cited_by_count": 14,
+      "cited_by_count": 20,
       "is_open_access": true,
       "oa_url": "https://download.atlantis-press.com/article/25871978.pdf",
       "concepts": [
@@ -4876,73 +4866,38 @@
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W2610476899",
-      "title": "Momentum and trend following trading strategies for currencies revisited : combining academia and industry",
+      "id": "https://openalex.org/W2765474852",
+      "title": "The Real Effects of the Financial Crisis on the Small- and Medium-Sized Enterprises",
       "year": 2017,
-      "doi": "10.2139/ssrn.2949379",
+      "doi": "10.5465/ambpp.2017.12058abstract",
       "authors": [
         {
-          "name": "Janick Rohrbach",
+          "name": "S.M. Zubair",
           "orcid": ""
         },
         {
-          "name": "Silvan Suremann",
-          "orcid": ""
+          "name": "Rezaul Kabir",
+          "orcid": "0000-0003-0396-6794"
         },
         {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
         }
       ],
-      "venue": "Zürcher Hochschule für Angewandte Wissenschaften digital collection (Zurich University of Applied Sciences)",
-      "type": "preprint",
-      "cited_by_count": 7,
-      "is_open_access": true,
-      "oa_url": "https://digitalcollection.zhaw.ch/handle/11475/15965",
-      "concepts": [
-        "Sharpe ratio",
-        "Trading strategy",
-        "Portfolio",
-        "Momentum (technical analysis)",
-        "Economics"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ]
-    },
-    {
-      "id": "https://openalex.org/W2945620307",
-      "title": "Bitcoin and Cryptocurrencies¡ªNot for the Faint-Hearted",
-      "year": 2017,
-      "doi": null,
-      "authors": [
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Martin Strika",
-          "orcid": ""
-        },
-        {
-          "name": "Julian Lorenz",
-          "orcid": "0000-0002-8893-4355"
-        }
-      ],
-      "venue": "International Finance and Banking",
-      "type": "article",
+      "venue": "Academy of Management Proceedings",
+      "type": "conference-abstract",
       "cited_by_count": 1,
       "is_open_access": false,
       "oa_url": null,
       "concepts": [
-        "Cryptocurrency",
-        "Univariate",
-        "Extreme value theory",
-        "Econometrics",
-        "Asset (computer security)"
+        "Financial crisis",
+        "Business",
+        "Entrepreneurship",
+        "Investment (military)",
+        "Sample (material)"
       ],
       "team_authors": [
-        "Joerg Osterrieder"
+        "Xiaohong Huang"
       ]
     },
     {
@@ -4960,7 +4915,7 @@
           "orcid": "0000-0002-0634-9516"
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -4981,44 +4936,13 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3124590377",
-      "title": "Arbitrage Opportunities in Diverse Markets via a Non-Equivalent Measure Change",
-      "year": 2017,
-      "doi": "10.2139/ssrn.2984318",
-      "authors": [
-        {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
-        },
-        {
-          "name": "Thorsten Rheinländer",
-          "orcid": "0000-0002-1993-0924"
-        }
-      ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 0,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.2984318",
-      "concepts": [
-        "Arbitrage",
-        "Measure (data warehouse)",
-        "Business",
-        "Financial economics",
-        "Econometrics"
-      ],
-      "team_authors": [
-        "Joerg Osterrieder"
-      ]
-    },
-    {
       "id": "https://openalex.org/W4646642",
       "title": "A Dynamic Market Microstructure Model with Market Orders and Random Order Book Depth",
       "year": 2017,
       "doi": "10.2139/ssrn.2984315",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -5039,68 +4963,79 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3125485902",
-      "title": "Bitcoin and Cryptocurrencies - Not for the Faint-Hearted",
+      "id": "https://openalex.org/W2580611969",
+      "title": "Government ownership, concentration, and the capital structure of firms: empirical analysis of an institutional context from China",
       "year": 2016,
-      "doi": "10.2139/ssrn.2867671",
+      "doi": null,
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
         },
         {
-          "name": "Julian Lorenz",
-          "orcid": ""
+          "name": "Rezaul Kabir",
+          "orcid": "0000-0003-0396-6794"
         },
         {
-          "name": "Martin Strika",
-          "orcid": ""
+          "name": "Lingling Zhang",
+          "orcid": "0000-0002-9988-6512"
         }
       ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 20,
-      "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.2867671",
+      "venue": "",
+      "type": "article",
+      "cited_by_count": 1,
+      "is_open_access": false,
+      "oa_url": null,
       "concepts": [
-        "Cryptocurrency",
-        "Univariate",
-        "Econometrics",
-        "Asset (computer security)",
-        "Extreme value theory"
+        "China",
+        "Context (archaeology)",
+        "Business",
+        "Government (linguistics)",
+        "Institutional analysis"
       ],
       "team_authors": [
-        "Joerg Osterrieder"
+        "Xiaohong Huang"
       ],
       "ml_finance_relevant": false
     },
     {
-      "id": "https://openalex.org/W3125876439",
-      "title": "The Statistics of Bitcoin and Cryptocurrencies",
-      "year": 2016,
-      "doi": "10.2139/ssrn.2872158",
+      "id": "https://openalex.org/W3151964899",
+      "title": "Testing the static trade-off theory and the pecking order theory of capital structure: Evidence from Dutch listed firms",
+      "year": 2014,
+      "doi": null,
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
-          "orcid": "0000-0003-0189-8636"
+          "name": "Bas Roerink",
+          "orcid": ""
+        },
+        {
+          "name": "Rezaul Kabir",
+          "orcid": "0000-0003-0396-6794"
+        },
+        {
+          "name": "Henry van Beusichem",
+          "orcid": "0000-0003-3752-1697"
+        },
+        {
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
         }
       ],
-      "venue": "SSRN Electronic Journal",
-      "type": "preprint",
-      "cited_by_count": 12,
+      "venue": "",
+      "type": "article",
+      "cited_by_count": 3,
       "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.2872158",
+      "oa_url": "https://essay.utwente.nl/65316/1/Roerink_BA_MB.pdf",
       "concepts": [
-        "Cryptocurrency",
-        "Econometrics",
-        "Liberian dollar",
-        "Economics",
-        "Nonparametric statistics"
+        "Pecking order theory",
+        "Capital structure",
+        "Pecking order",
+        "Debt ratio",
+        "Debt"
       ],
       "team_authors": [
-        "Joerg Osterrieder"
-      ],
-      "ml_finance_relevant": false
+        "Xiaohong Huang"
+      ]
     },
     {
       "id": "https://openalex.org/W2334819703",
@@ -5119,9 +5054,9 @@
       ],
       "venue": "Journal of Forecasting",
       "type": "article",
-      "cited_by_count": 28,
-      "is_open_access": false,
-      "oa_url": null,
+      "cited_by_count": 42,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.2139/ssrn.1884237",
       "concepts": [
         "Autoregressive fractionally integrated moving average",
         "Econometrics",
@@ -5132,6 +5067,69 @@
       "team_authors": [
         "Axel Gross-Klussmann"
       ]
+    },
+    {
+      "id": "https://openalex.org/W1943541897",
+      "title": "Explaining the performance of Chinese equity funds",
+      "year": 2013,
+      "doi": null,
+      "authors": [
+        {
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
+        },
+        {
+          "name": "Qiqiang Shi",
+          "orcid": ""
+        }
+      ],
+      "venue": "University of Twente Research Information",
+      "type": "conference-paper",
+      "cited_by_count": 11,
+      "is_open_access": true,
+      "oa_url": "https://research.utwente.nl/files/5528955/Performance_of_Chinese_mutual_funds_PBFEAM_conference.pdf",
+      "concepts": [
+        "Equity (law)",
+        "Investment management",
+        "Business",
+        "Fund of funds",
+        "Expense ratio"
+      ],
+      "team_authors": [
+        "Xiaohong Huang"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3123831522",
+      "title": "Performance persistence of Dutch pension plans",
+      "year": 2012,
+      "doi": null,
+      "authors": [
+        {
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
+        },
+        {
+          "name": "Ronald J. Mahieu",
+          "orcid": ""
+        }
+      ],
+      "venue": "Research portal (Tilburg University)",
+      "type": "article",
+      "cited_by_count": 1,
+      "is_open_access": true,
+      "oa_url": "https://repository.tilburguniversity.edu/bitstreams/c0deec70-a8d4-4bcc-b2a0-306de68ee84e/download",
+      "concepts": [
+        "Persistence (discontinuity)",
+        "Pension",
+        "Business",
+        "Economics",
+        "Actuarial science"
+      ],
+      "team_authors": [
+        "Xiaohong Huang"
+      ],
+      "ml_finance_relevant": false
     },
     {
       "id": "https://openalex.org/W1772893583",
@@ -5146,9 +5144,9 @@
       ],
       "venue": "edoc Publication server (Humboldt University of Berlin)",
       "type": "dissertation",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "is_open_access": true,
-      "oa_url": "http://edoc.hu-berlin.de/18452/17224",
+      "oa_url": "https://edoc.hu-berlin.de/bitstreams/0bf3dd0c-c985-4c3d-91cb-f59c35404057/download",
       "concepts": [
         "Market liquidity",
         "Volatility (finance)",
@@ -5161,65 +5159,65 @@
       ]
     },
     {
-      "id": "https://openalex.org/W3121242372",
-      "title": "Predicting Bid-Ask Spreads Using Long Memory Autoregressive Conditional Poisson Models",
+      "id": "https://openalex.org/W3122863960",
+      "title": "Performance Persistence of Dutch Pension Funds",
       "year": 2011,
-      "doi": "10.18452/4332",
+      "doi": "10.1007/s10645-011-9176-3",
       "authors": [
         {
-          "name": "Axel Groß-Klußmann",
-          "orcid": ""
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
         },
         {
-          "name": "Nikolaus Hautsch",
-          "orcid": "0000-0001-9702-3871"
+          "name": "Ronald J. Mahieu",
+          "orcid": ""
         }
       ],
-      "venue": "edoc Publication server (Humboldt University of Berlin)",
-      "type": "report",
-      "cited_by_count": 25,
+      "venue": "De Economist",
+      "type": "article",
+      "cited_by_count": 24,
       "is_open_access": true,
-      "oa_url": "https://edoc.hu-berlin.de/bitstreams/6c4bbe12-bf0c-48af-bc2a-dad30d5edead/download",
+      "oa_url": "https://doi.org/10.1007/s10645-011-9176-3",
       "concepts": [
-        "Autoregressive fractionally integrated moving average",
-        "Econometrics",
-        "Autoregressive model",
-        "Bid price",
-        "Ask price"
+        "Pension",
+        "Global assets under management",
+        "Fund of funds",
+        "Passive management",
+        "Business"
       ],
       "team_authors": [
-        "Axel Gross-Klussmann"
+        "Xiaohong Huang"
       ]
     },
     {
-      "id": "https://openalex.org/W1962101495",
-      "title": "Predicting Bid-Ask Spreads Using Long Memory Autoregressive Conditional Poisson Models",
+      "id": "https://openalex.org/W2247465737",
+      "title": "Guaranteeing Benefits in Generational Pension Plans",
       "year": 2011,
-      "doi": "10.2139/ssrn.1884237",
+      "doi": "10.2139/ssrn.1707999",
       "authors": [
         {
-          "name": "Axel Groß-Klußmann",
-          "orcid": ""
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
         },
         {
-          "name": "Nikolaus Hautsch",
-          "orcid": "0000-0001-9702-3871"
+          "name": "Ronald J. Mahieu",
+          "orcid": ""
         }
       ],
       "venue": "SSRN Electronic Journal",
       "type": "preprint",
-      "cited_by_count": 10,
+      "cited_by_count": 1,
       "is_open_access": true,
-      "oa_url": "https://doi.org/10.2139/ssrn.1884237",
+      "oa_url": "https://doi.org/10.2139/ssrn.1707999",
       "concepts": [
-        "Ask price",
-        "Download",
-        "Autoregressive model",
-        "Computer science",
-        "Poisson regression"
+        "Pension",
+        "Business",
+        "Actuarial science",
+        "Public economics",
+        "Economics"
       ],
       "team_authors": [
-        "Axel Gross-Klussmann"
+        "Xiaohong Huang"
       ],
       "ml_finance_relevant": false
     },
@@ -5240,7 +5238,7 @@
       ],
       "venue": "Journal of Empirical Finance",
       "type": "article",
-      "cited_by_count": 266,
+      "cited_by_count": 334,
       "is_open_access": false,
       "oa_url": null,
       "concepts": [
@@ -5255,19 +5253,78 @@
       ]
     },
     {
+      "id": "https://openalex.org/W2098682622",
+      "title": "An Analysis of Occupational Pension Provision: From Evaluation to Redesign",
+      "year": 2010,
+      "doi": null,
+      "authors": [
+        {
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
+        }
+      ],
+      "venue": "EUR Research Repository (Erasmus University Rotterdam)",
+      "type": "dissertation",
+      "cited_by_count": 88,
+      "is_open_access": true,
+      "oa_url": "http://repub.eur.nl/pub/19674",
+      "concepts": [
+        "Pension",
+        "Valuation (finance)",
+        "Actuarial science",
+        "Asset allocation",
+        "Economics"
+      ],
+      "team_authors": [
+        "Xiaohong Huang"
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2740418922",
+      "title": "Guaranteeing Generational Pension Plan Benefits",
+      "year": 2010,
+      "doi": null,
+      "authors": [
+        {
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
+        },
+        {
+          "name": "Ronan Mahieu",
+          "orcid": ""
+        }
+      ],
+      "venue": "University of Twente Research Information",
+      "type": "conference-paper",
+      "cited_by_count": 0,
+      "is_open_access": false,
+      "oa_url": null,
+      "concepts": [
+        "Plan (archaeology)",
+        "Pension plan",
+        "Business",
+        "Pension",
+        "Actuarial science"
+      ],
+      "team_authors": [
+        "Xiaohong Huang"
+      ],
+      "ml_finance_relevant": false
+    },
+    {
       "id": "https://openalex.org/W2781521476",
       "title": "Arbitrage, Market Microstructure and the Limit Order Book",
       "year": 2009,
       "doi": null,
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "",
       "type": "book",
-      "cited_by_count": 8,
+      "cited_by_count": 5,
       "is_open_access": false,
       "oa_url": null,
       "concepts": [
@@ -5298,9 +5355,9 @@
       ],
       "venue": "RePEc: Research Papers in Economics",
       "type": "preprint",
-      "cited_by_count": 6,
+      "cited_by_count": 5,
       "is_open_access": true,
-      "oa_url": "http://edoc.hu-berlin.de/18452/4880",
+      "oa_url": "https://www.econstor.eu/bitstream/10419/43206/1/622759442.pdf",
       "concepts": [
         "Market liquidity",
         "Volatility (finance)",
@@ -5311,6 +5368,38 @@
       "team_authors": [
         "Axel Gross-Klussmann"
       ]
+    },
+    {
+      "id": "https://openalex.org/W4255674839",
+      "title": "Generational Pension Plan Designs",
+      "year": 2009,
+      "doi": "10.2139/ssrn.1342949",
+      "authors": [
+        {
+          "name": "Xiaohong Huang",
+          "orcid": "0000-0003-0532-2773"
+        },
+        {
+          "name": "Ronald J. Mahieu",
+          "orcid": ""
+        }
+      ],
+      "venue": "SSRN Electronic Journal",
+      "type": "preprint",
+      "cited_by_count": 1,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.2139/ssrn.1342949",
+      "concepts": [
+        "Pension",
+        "Plan (archaeology)",
+        "Pension plan",
+        "Business",
+        "Actuarial science"
+      ],
+      "team_authors": [
+        "Xiaohong Huang"
+      ],
+      "ml_finance_relevant": false
     },
     {
       "id": "https://openalex.org/W2125786555",
@@ -5354,13 +5443,13 @@
           "orcid": ""
         },
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
       "venue": "The Journal of Trading",
       "type": "article",
-      "cited_by_count": 8,
+      "cited_by_count": 12,
       "is_open_access": false,
       "oa_url": null,
       "concepts": [
@@ -5381,7 +5470,7 @@
       "doi": "10.3929/ethz-a-005369031",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -5408,7 +5497,7 @@
       "doi": "10.1007/s10436-006-0037-z",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         },
         {
@@ -5418,7 +5507,7 @@
       ],
       "venue": "Annals of Finance",
       "type": "article",
-      "cited_by_count": 17,
+      "cited_by_count": 19,
       "is_open_access": false,
       "oa_url": null,
       "concepts": [
@@ -5439,7 +5528,7 @@
       "doi": "10.2139/ssrn.881274",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
@@ -5467,7 +5556,7 @@
       "doi": "10.2139/ssrn.676028",
       "authors": [
         {
-          "name": "Joerg R. Osterrieder",
+          "name": "Joerg Robert Osterrieder",
           "orcid": "0000-0003-0189-8636"
         }
       ],
