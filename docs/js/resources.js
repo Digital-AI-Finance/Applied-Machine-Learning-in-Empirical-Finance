@@ -183,26 +183,30 @@
             card.appendChild(tagsDiv);
         }
 
-        // Visit link
-        const visitLink = document.createElement('a');
-        visitLink.href = isSafeUrl(dataset.url) ? dataset.url : '#';
-        visitLink.target = '_blank';
-        visitLink.rel = 'noopener noreferrer';
-        visitLink.className = 'btn btn-secondary mt-2';
-        visitLink.textContent = 'Visit';
-        card.appendChild(visitLink);
+        // Buttons: one row at the bottom of the card; both leave the site
+        const actions = document.createElement('div');
+        actions.className = 'card-actions';
 
-        // Code link (if present)
-        if (dataset.code_url) {
-            card.appendChild(document.createTextNode(' '));
-            const codeLink = document.createElement('a');
-            codeLink.href = isSafeUrl(dataset.code_url) ? dataset.code_url : '#';
-            codeLink.target = '_blank';
-            codeLink.rel = 'noopener noreferrer';
-            codeLink.className = 'btn btn-secondary mt-2';
-            codeLink.textContent = 'Code';
-            card.appendChild(codeLink);
+        function externalButton(label, url) {
+            const link = document.createElement('a');
+            link.href = isSafeUrl(url) ? url : '#';
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.className = 'btn btn-secondary';
+            link.appendChild(document.createTextNode(label + ' '));
+            const arrow = document.createElement('span');
+            arrow.setAttribute('aria-hidden', 'true');
+            arrow.textContent = '\u2197';
+            link.appendChild(arrow);
+            return link;
         }
+
+        actions.appendChild(externalButton('Visit Website', dataset.url));
+        if (dataset.code_url) {
+            const onGitHub = dataset.code_url.indexOf('://github.com/') !== -1;
+            actions.appendChild(externalButton(onGitHub ? 'View on GitHub' : 'View Code', dataset.code_url));
+        }
+        card.appendChild(actions);
 
         return card;
     }

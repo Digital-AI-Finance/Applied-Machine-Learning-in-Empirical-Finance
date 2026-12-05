@@ -1673,14 +1673,13 @@ summary:focus-visible {
     padding: 0.05rem 0.3rem;
     font-size: 10px;
 }
-/* Tool card: tags left, GitHub logo bottom right */
-.tool-card-footer {
+/* Row of buttons at the bottom of a card (tools and datasets) */
+.card-actions {
     display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
+    flex-wrap: wrap;
     gap: 0.5rem;
     margin-top: auto;
-    padding-top: 0.5rem;
+    padding-top: 0.75rem;
 }
 .card-link {
     display: inline-block;
