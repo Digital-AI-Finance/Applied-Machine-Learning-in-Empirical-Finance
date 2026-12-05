@@ -1,6 +1,6 @@
 /**
  * Publications page controller
- * Handles filtering, sorting, charts, and live refresh from OpenAlex
+ * Handles filtering, sorting and charts
  */
 (function() {
     'use strict';
@@ -8,7 +8,6 @@
     var allPublications = [];
     var filteredPublications = [];
     var currentSort = { column: 'year', ascending: false };
-    var REFRESH_COOLDOWN_MS = 30000;
 
     document.addEventListener('DOMContentLoaded', async function() {
         showLoading(true);
@@ -31,7 +30,6 @@
         document.getElementById('search-input').addEventListener('input', applyFilters);
         document.getElementById('year-filter').addEventListener('change', applyFilters);
         document.getElementById('author-filter').addEventListener('change', applyFilters);
-        document.getElementById('refresh-btn').addEventListener('click', refreshData);
 
         // Sortable column headers via data-sort attribute
         document.querySelectorAll('th[data-sort]').forEach(function(th) {
@@ -107,53 +105,5 @@
         OpenAlexAPI.renderPublicationsTable(publications);
         var info = document.getElementById('pagination-info');
         info.textContent = 'Showing ' + publications.length + ' of ' + allPublications.length + ' publications';
-    }
-
-    async function refreshData() {
-        var btn = document.getElementById('refresh-btn');
-        btn.textContent = 'Refreshing...';
-        btn.disabled = true;
-        showLoading(true);
-
-        try {
-            var data = await OpenAlexAPI.refreshFromOpenAlex();
-            var errorEl = document.getElementById('refresh-error');
-
-            if (data.error) {
-                errorEl.textContent = data.error;
-                errorEl.style.display = 'block';
-            } else {
-                errorEl.style.display = 'none';
-                allPublications = data.publications || [];
-                filteredPublications = [].concat(allPublications);
-                updateStatistics(data.statistics);
-                applyFilters();
-            }
-        } catch (error) {
-            console.error('Error refreshing:', error);
-            var errorEl = document.getElementById('refresh-error');
-            errorEl.textContent = 'Error refreshing publications. Please try again.';
-            errorEl.style.display = 'block';
-        }
-
-        showLoading(false);
-        startCooldown(btn);
-    }
-
-    function startCooldown(btn) {
-        var remaining = REFRESH_COOLDOWN_MS / 1000;
-        btn.textContent = 'Wait ' + remaining + 's';
-        btn.disabled = true;
-
-        var interval = setInterval(function() {
-            remaining--;
-            if (remaining <= 0) {
-                clearInterval(interval);
-                btn.textContent = 'Refresh from OpenAlex';
-                btn.disabled = false;
-            } else {
-                btn.textContent = 'Wait ' + remaining + 's';
-            }
-        }, 1000);
     }
 })();

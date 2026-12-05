@@ -1,16 +1,8 @@
 /**
- * OpenAlex API Integration for Publications
- * Fetches and displays academic publications with live refresh capability
+ * OpenAlex Publications
+ * Displays academic publications from data/publications.json,
+ * which scripts/fetch_openalex.py builds from OpenAlex.
  */
-
-const OPENALEX_BASE = 'https://api.openalex.org';
-const EMAIL = 'dennis.hoffmann@utwente.nl';
-
-// Team author IDs from OpenAlex - Only Joerg and Axel
-const TEAM_AUTHORS = [
-    { id: 'A5032430973', name: 'Joerg Osterrieder', minWorks: 50 },
-    { id: 'A5049079953', name: 'Axel Gross-Klussmann', minWorks: 5 }
-];
 
 // Cache for publications
 let publicationsCache = null;
@@ -35,94 +27,6 @@ async function loadPublicationsFromFile() {
         console.error('Error loading publications:', error);
         return null;
     }
-}
-
-/**
- * Fetch fresh publications from OpenAlex API
- */
-async function refreshFromOpenAlex() {
-    const publications = [];
-    const seenIds = new Set();
-    let failedCount = 0;
-
-    for (const author of TEAM_AUTHORS) {
-        try {
-            let cursor = '*';
-            while (cursor) {
-                const url = `${OPENALEX_BASE}/works?filter=author.id:${author.id}&per_page=200&sort=publication_year:desc&cursor=${cursor}&mailto=${EMAIL}`;
-                const response = await fetch(url);
-                if (!response.ok) { failedCount++; break; }
-
-                const data = await response.json();
-                const results = data.results || [];
-                if (results.length === 0) break;
-
-                for (const work of results) {
-                    if (seenIds.has(work.id)) continue;
-                    seenIds.add(work.id);
-
-                    publications.push({
-                        id: work.id,
-                        title: work.title || 'Untitled',
-                        year: work.publication_year,
-                        doi: (work.doi || '').replace('https://doi.org/', ''),
-                        authors: (work.authorships || []).slice(0, 5).map(a => ({
-                            name: a.author?.display_name || '',
-                            orcid: (a.author?.orcid || '').replace('https://orcid.org/', '')
-                        })),
-                        venue: work.primary_location?.source?.display_name || '',
-                        cited_by_count: work.cited_by_count || 0,
-                        is_open_access: work.open_access?.is_oa || false,
-                        oa_url: work.open_access?.oa_url || ''
-                    });
-                }
-
-                cursor = data.meta?.next_cursor || null;
-                if (cursor) await new Promise(r => setTimeout(r, 500));
-            }
-        } catch (error) {
-            console.error(`Error fetching works for ${author.name}:`, error);
-            failedCount++;
-        }
-    }
-
-    if (failedCount === TEAM_AUTHORS.length) {
-        return { publications: [], statistics: null, error: 'Failed to fetch publications from OpenAlex. Please try again later.' };
-    }
-
-    // Sort by year descending
-    publications.sort((a, b) => (b.year || 0) - (a.year || 0));
-    publicationsCache = publications;
-
-    // Calculate statistics
-    statisticsCache = calculateStatistics(publications);
-
-    return { publications, statistics: statisticsCache };
-}
-
-/**
- * Calculate publication statistics
- */
-function calculateStatistics(publications) {
-    const byYear = {};
-    let totalCitations = 0;
-
-    for (const pub of publications) {
-        if (pub.year) {
-            byYear[pub.year] = (byYear[pub.year] || 0) + 1;
-        }
-        totalCitations += pub.cited_by_count || 0;
-    }
-
-    const currentYear = new Date().getFullYear();
-    const recentCount = publications.filter(p => p.year && p.year >= currentYear - 2).length;
-
-    return {
-        total_publications: publications.length,
-        total_citations: totalCitations,
-        by_year: byYear,
-        recent_count: recentCount
-    };
 }
 
 /**
@@ -492,7 +396,6 @@ function populateYearFilter(publications, selectId = 'year-filter') {
 // Export functions for use in HTML
 window.OpenAlexAPI = {
     loadPublicationsFromFile,
-    refreshFromOpenAlex,
     renderPublicationsTable,
     filterPublications,
     sortPublications,
