@@ -592,6 +592,12 @@ main {
 .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
 .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; }
 
+/* Home timeline: title spans both columns; 0.25rem + 0.75rem row gap = the usual 1rem */
+.timeline-layout > .section-title {
+    grid-column: 1 / -1;
+    margin-bottom: 0.25rem;
+}
+
 /* Related Projects */
 #related-projects .section-title {
     margin-bottom: 1.25rem;
@@ -1521,8 +1527,9 @@ summary:focus-visible {
     .grid-2, .grid-3, .grid-4 {
         grid-template-columns: 1fr;
     }
-    /* Home: Expected Outputs and Recent Updates above the timeline on small screens */
+    /* Home: Expected Outputs and Recent Updates above the timeline title and timeline on small screens */
     .timeline-layout .timeline-aside { order: -1; }
+    .timeline-layout > .section-title { margin-top: 1rem; }
     .dataset-category-grid {
         grid-template-columns: 1fr;
     }
