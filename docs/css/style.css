@@ -487,6 +487,9 @@ main {
 .card > div:last-child > .btn:last-child {
     margin-top: auto;
 }
+.card > .btn {
+    align-self: flex-start;
+}
 .card:hover {
     box-shadow: var(--shadow-md);
     border-color: var(--primary);
