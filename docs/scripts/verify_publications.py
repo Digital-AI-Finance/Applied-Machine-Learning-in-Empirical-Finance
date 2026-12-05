@@ -16,7 +16,8 @@ AUTHORIZED_AUTHORS = {
     "Axel Gross-Klussmann",
     "Axel Groß-Klußmann",
     "Axel Grossklussmann",
-    "A. Gross-Klussmann"
+    "A. Gross-Klussmann",
+    "Xiaohong Huang"
 }
 
 

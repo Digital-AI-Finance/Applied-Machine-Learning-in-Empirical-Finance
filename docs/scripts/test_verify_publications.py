@@ -34,9 +34,12 @@ class TestAuthorizedAuthors(unittest.TestCase):
         self.assertIn("Axel Grossklussmann", AUTHORIZED_AUTHORS)
         self.assertIn("A. Gross-Klussmann", AUTHORIZED_AUTHORS)
 
+    def test_xiaohong_included(self):
+        """Test Xiaohong Huang is in authorized list."""
+        self.assertIn("Xiaohong Huang", AUTHORIZED_AUTHORS)
+
     def test_unauthorized_not_included(self):
         """Test unauthorized authors are not in list."""
-        self.assertNotIn("Xiaohong Huang", AUTHORIZED_AUTHORS)
         self.assertNotIn("Dennis Hoffmann", AUTHORIZED_AUTHORS)
         self.assertNotIn("Random Author", AUTHORIZED_AUTHORS)
 
@@ -77,9 +80,15 @@ class TestVerifyPublicationAuthors(unittest.TestCase):
         result = verify_publication_authors(pubs)
         self.assertTrue(result["valid"])
 
+    def test_valid_single_pub_xiaohong(self):
+        """Test verification passes with Xiaohong as author."""
+        pubs = [{"team_authors": ["Xiaohong Huang"], "title": "Test"}]
+        result = verify_publication_authors(pubs)
+        self.assertTrue(result["valid"])
+
     def test_invalid_unauthorized_author(self):
         """Test verification fails with unauthorized author."""
-        pubs = [{"team_authors": ["Xiaohong Huang"], "title": "Test"}]
+        pubs = [{"team_authors": ["Dennis Hoffmann"], "title": "Test"}]
         result = verify_publication_authors(pubs)
         self.assertFalse(result["valid"])
         self.assertEqual(result["invalid_count"], 1)

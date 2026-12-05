@@ -33,6 +33,9 @@ ML_FINANCE_CONCEPTS = [
     "market"
 ]
 
+# OpenAlex work types that are not publications
+EXCLUDED_WORK_TYPES = {"peer-review"}
+
 
 def load_team_info(team_json_path: Path) -> list:
     """Load team info from JSON file."""
@@ -166,8 +169,8 @@ def fetch_all_publications(team_info: list) -> list:
     all_publications = []
     seen_ids = set()
 
-    # Only include publications from Joerg Osterrieder and Axel Gross-Klussmann
-    INCLUDED_AUTHORS = ["Joerg Osterrieder", "Axel Gross-Klussmann"]
+    # Only include publications from the supervision team
+    INCLUDED_AUTHORS = ["Joerg Osterrieder", "Axel Gross-Klussmann", "Xiaohong Huang"]
 
     for member in team_info:
         # Filter to only include specified authors
@@ -196,6 +199,10 @@ def fetch_all_publications(team_info: list) -> list:
             if work_id in seen_ids:
                 continue
 
+            # Peer-review records (e.g. Publons author responses) are not publications
+            if work.get("type") in EXCLUDED_WORK_TYPES:
+                continue
+
             if is_ml_finance_relevant(work):
                 pub_info = extract_work_info(work)
                 pub_info["team_authors"] = [member["name"]]
@@ -214,7 +221,58 @@ def fetch_all_publications(team_info: list) -> list:
 
         time.sleep(1)  # Rate limiting between authors
 
-    return all_publications
+    return merge_duplicate_titles(all_publications)
+
+
+def normalize_title(title: str) -> str:
+    """Lower-case a title and keep only letters, digits and single spaces."""
+
+    cleaned = "".join(ch if ch.isalnum() else " " for ch in (title or "").lower())
+    return " ".join(cleaned.split())
+
+
+def merge_duplicate_titles(publications: list) -> list:
+    """Keep one record per title, preferring published versions over preprints.
+
+    OpenAlex can hold several records for one paper (e.g. two SSRN versions,
+    or an SSRN preprint and the journal article). Records with the same
+    normalized title are merged: the kept record is the non-preprint one,
+    then the one with a DOI, then the most cited, then the most recent.
+    """
+
+    groups = {}
+    order = []
+    for pub in publications:
+        key = normalize_title(pub.get("title"))
+        if not key:
+            key = pub.get("id")
+        if key not in groups:
+            groups[key] = []
+            order.append(key)
+        groups[key].append(pub)
+
+    merged = []
+    for key in order:
+        group = groups[key]
+        kept = max(group, key=lambda p: (
+            p.get("type") != "preprint",
+            bool(p.get("doi")),
+            p.get("cited_by_count") or 0,
+            p.get("year") or 0,
+        ))
+        if len(group) > 1:
+            team_authors = []
+            for pub in group:
+                for name in pub.get("team_authors", []):
+                    if name not in team_authors:
+                        team_authors.append(name)
+            kept["team_authors"] = team_authors
+            if any(p.get("ml_finance_relevant", True) for p in group):
+                kept.pop("ml_finance_relevant", None)
+            print(f"  Merged {len(group)} records: {kept.get('title', '')[:70]}")
+        merged.append(kept)
+
+    return merged
 
 
 def generate_statistics(publications: list) -> dict:
@@ -237,7 +295,7 @@ def generate_statistics(publications: list) -> dict:
     top_cited = sorted(relevant, key=lambda x: x.get("cited_by_count", 0), reverse=True)[:10]
 
     # Recent publications (last 3 years)
-    current_year = 2025
+    current_year = time.localtime().tm_year
     recent = [p for p in relevant if p.get("year") and p["year"] >= current_year - 2]
 
     return {
