@@ -916,6 +916,16 @@ main {
     margin-left: 0;
 }
 
+/* News page: wide timeline with photos inside the entries, narrower side column */
+.news-layout {
+    grid-template-columns: 3fr 2fr;
+    gap: 2.5rem;
+}
+.timeline-item .event-photo {
+    margin: 0.75rem 0 0;
+    max-width: 560px;
+}
+
 /* Date-first metadata uses the same tag style as the rest of the site. */
 .timeline-meta {
     display: flex;
@@ -947,7 +957,9 @@ main {
     border-color: var(--primary-light);
 }
 .timeline-meta .tag-code,
-[data-theme="dark"] .timeline-meta .tag.tag-code {
+[data-theme="dark"] .timeline-meta .tag.tag-code,
+.event-card > .tag-code,
+[data-theme="dark"] .event-card > .tag.tag-code {
     background: var(--tooling-light);
     color: var(--tooling);
     border-color: var(--tooling-light);
@@ -1506,6 +1518,8 @@ summary:focus-visible {
     .grid-2, .grid-3, .grid-4 {
         grid-template-columns: 1fr;
     }
+    /* Home: Expected Outputs and Recent Updates above the timeline on small screens */
+    .timeline-layout .timeline-aside { order: -1; }
     .dataset-category-grid {
         grid-template-columns: 1fr;
     }

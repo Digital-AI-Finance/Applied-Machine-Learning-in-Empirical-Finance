@@ -15,7 +15,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=20261205-code-tag">
+    <link rel="stylesheet" href="css/style.css?v=20261205-news-featured">
     <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -49,98 +49,66 @@
             </div>
         </section>
 
-        <!-- Timeline -->
+        <!-- Left: every past entry, newest first, photos inside the entries.
+             Right: featured code releases.
+             Each past entry of the home page timeline appears here with the same wording. -->
         <section class="section">
             <div class="container">
-                <div class="grid-2" style="gap: 4rem;">
+                <div class="grid-2 timeline-layout news-layout">
                     <div>
-                        <h2 id="timeline" class="mb-4">PhD Project Timeline</h2>
-                        <ol class="timeline" aria-label="Project timeline">
+                        <ol id="timeline" class="timeline" aria-label="Project timeline, newest first">
                             <li class="timeline-item">
                                 <div class="timeline-meta">
-                                    <div class="timeline-date">December 2025</div>
-                                </div>
-                                <h4 class="timeline-title">Project Launch</h4>
-                                <p class="timeline-text">
-                                    Start of the industry PhD project at the University of Twente in
-                                    collaboration with Quoniam Asset Management.
-                                </p>
-                            </li>
-
-                            <li class="timeline-item">
-                                <div class="timeline-meta">
-                                    <div class="timeline-date">December 2025</div>
-                                </div>
-                                <h4 class="timeline-title">Website Launch</h4>
-                                <p class="timeline-text">
-                                    Launch of the project website with OpenAlex integration, the research
-                                    agenda and team information.
-                                </p>
-                            </li>
-
-                            <li class="timeline-item">
-                                <div class="timeline-meta">
-                                    <div class="timeline-date">Start Q1 2026</div>
+                                    <div class="timeline-date">30 November 2026</div>
                                     <span class="timeline-separator" aria-hidden="true">&middot;</span>
-                                    <span class="tag tag-paper">Working Paper</span>
+                                    <span class="tag tag-accent">Talk</span>
                                 </div>
-                                <h4 class="timeline-title">A Computational Pipeline for Systematic Literature Reviews in Empirical Finance: Methodology and Application to ML-Augmented Portfolio Allocation</h4>
+                                <h4 class="timeline-title">Digital Finance for Supervision - European Central Bank, Frankfurt</h4>
                                 <p class="timeline-text">
-                                    Development of a computational pipeline for systematic literature reviews,
-                                    applied to machine learning in portfolio allocation. Literature synthesis
-                                    in progress.
+                                    Presented &ldquo;Linking 10-K risk disclosures to macro news headlines&rdquo;
+                                    at the MSCA DIGITAL Network workshop held at the European Central Bank.
+                                    <br>
+                                    <a href="https://digital-ai-finance.github.io/digital-finance-supervision/#about" target="_blank" rel="noopener noreferrer" class="card-link">&rarr; Event Details</a>
                                 </p>
+                                <figure class="event-photo">
+                                    <img src="assets/images/events/2026-11_ecb_digital-finance-for-supervision.jpg" width="1600" height="1067" decoding="async"
+                                         alt="Group photo of workshop participants in front of the European Central Bank name wall and European flags">
+                                    <figcaption>Participants of Digital Finance for Supervision at the European Central Bank, Frankfurt am Main, 30 November 2026</figcaption>
+                                </figure>
                             </li>
-
                             <li class="timeline-item">
                                 <div class="timeline-meta">
-                                    <div class="timeline-date">Start Q2 2026</div>
-                                    <span class="timeline-separator" aria-hidden="true">&middot;</span>
-                                    <span class="tag tag-paper">Working Paper</span>
+                                    <div class="timeline-date">October 2026</div>
                                 </div>
-                                <h4 class="timeline-title">When Disclosed Risks Materialize: Firm-Level Narrative Risk from 10-K Filings and Macro News</h4>
-                                <p class="timeline-text">
-                                    Research on the relationship between firm-level risk disclosures in 10-K
-                                    filings and macroeconomic news.
-                                </p>
+                                <h4 class="timeline-title">PhD Qualifier - Passed</h4>
+                                <p class="timeline-text">Formal assessment of research progress and plans for the remainder of the PhD at the University of Twente.</p>
                             </li>
-
                             <li class="timeline-item">
                                 <div class="timeline-meta">
-                                    <div class="timeline-date">June 2026</div>
+                                    <div class="timeline-date">October 2026</div>
                                     <span class="timeline-separator" aria-hidden="true">&middot;</span>
-                                    <span class="tag">Training</span>
+                                    <span class="tag tag-code">Code Release</span>
                                 </div>
-                                <h4 class="timeline-title">Communication Skills and Scientific Communication</h4>
+                                <h4 class="timeline-title">SEC 10-K Item 1A Risk Factor Extractor</h4>
                                 <p class="timeline-text">
-                                    Completed training in audience-specific communication and scientific message design.
+                                    MIT-licensed code for extracting Item 1A risk factors from SEC Form 10-K filings.
+                                    <br>
+                                    <a href="https://github.com/HoffmannDennis/edgar-10k-item1a" target="_blank" rel="noopener noreferrer" class="card-link">&rarr; View Repository</a>
                                 </p>
                             </li>
-
                             <li class="timeline-item">
                                 <div class="timeline-meta">
-                                    <div class="timeline-date">June 2026</div>
+                                    <div class="timeline-date">September 2026</div>
                                     <span class="timeline-separator" aria-hidden="true">&middot;</span>
-                                    <span class="tag">Training</span>
+                                    <span class="tag tag-code">Code Release</span>
                                 </div>
-                                <h4 class="timeline-title">Data Management Bootcamp</h4>
+                                <h4 class="timeline-title">LaTeX Claim &amp; Bibliography Checker</h4>
                                 <p class="timeline-text">
-                                    Completed training in research data management, covering documentation, storage, security, preservation and reuse.
+                                    MIT-licensed code for checking LaTeX citations against bibliography metadata and cited abstracts.
+                                    <br>
+                                    <a href="https://github.com/HoffmannDennis/latex-claim-and-bib-checker" target="_blank" rel="noopener noreferrer" class="card-link">&rarr; View Repository</a>
                                 </p>
                             </li>
-
-                            <li class="timeline-item">
-                                <div class="timeline-meta">
-                                    <div class="timeline-date">June 2026</div>
-                                    <span class="timeline-separator" aria-hidden="true">&middot;</span>
-                                    <span class="tag">Training</span>
-                                </div>
-                                <h4 class="timeline-title">Academic Integrity</h4>
-                                <p class="timeline-text">
-                                    Completed Academic Integrity training.
-                                </p>
-                            </li>
-
                             <li class="timeline-item">
                                 <div class="timeline-meta">
                                     <div class="timeline-date">17 September 2026</div>
@@ -155,210 +123,62 @@
                                     <br>
                                     <a href="https://tu-dresden.de/bu/wirtschaft/bwl/finance/events/ai-in-finance-conference/3-aif" target="_blank" rel="noopener noreferrer" class="card-link">&rarr; Event Details</a>
                                 </p>
+                                <figure class="event-photo">
+                                    <img src="assets/images/events/2026-09_tu-dresden_ai-in-finance.jpg" width="1600" height="1066" loading="lazy" decoding="async"
+                                         alt="Group photo of conference participants wearing TU Dresden caps at Impact Hub Dresden">
+                                    <figcaption>Participants of the 3rd Conference on AI in Finance, Impact Hub Dresden, September 2026</figcaption>
+                                </figure>
                             </li>
-
                             <li class="timeline-item">
                                 <div class="timeline-meta">
-                                    <div class="timeline-date">September 2026</div>
+                                    <div class="timeline-date">Start Q2 2026</div>
                                     <span class="timeline-separator" aria-hidden="true">&middot;</span>
-                                    <span class="tag tag-code">Code Release</span>
+                                    <span class="tag tag-paper">Working Paper</span>
                                 </div>
-                                <h4 class="timeline-title">LaTeX Claim &amp; Bibliography Checker</h4>
-                                <p class="timeline-text">
-                                    MIT-licensed code for checking LaTeX citations against bibliography metadata and cited abstracts.
-                                    <br>
-                                    <a href="https://github.com/HoffmannDennis/latex-claim-and-bib-checker" target="_blank" rel="noopener noreferrer" class="card-link">&rarr; View Repository</a>
-                                </p>
+                                <h4 class="timeline-title">When Disclosed Risks Materialize: Firm-Level Narrative Risk from 10-K Filings and Macro News</h4>
+                                <p class="timeline-text">Research on the relationship between firm-level risk disclosures in 10-K filings and macroeconomic news.</p>
                             </li>
-
                             <li class="timeline-item">
                                 <div class="timeline-meta">
-                                    <div class="timeline-date">October 2026</div>
+                                    <div class="timeline-date">Start Q1 2026</div>
                                     <span class="timeline-separator" aria-hidden="true">&middot;</span>
-                                    <span class="tag tag-code">Code Release</span>
+                                    <span class="tag tag-paper">Working Paper</span>
                                 </div>
-                                <h4 class="timeline-title">SEC 10-K Item 1A Risk Factor Extractor</h4>
-                                <p class="timeline-text">
-                                    MIT-licensed code for extracting Item 1A risk factors from SEC Form 10-K filings.
-                                    <br>
-                                    <a href="https://github.com/HoffmannDennis/edgar-10k-item1a" target="_blank" rel="noopener noreferrer" class="card-link">&rarr; View Repository</a>
-                                </p>
+                                <h4 class="timeline-title">A Computational Pipeline for Systematic Literature Reviews in Empirical Finance: Methodology and Application to ML-Augmented Portfolio Allocation</h4>
+                                <p class="timeline-text">Development of a computational pipeline for systematic literature reviews, applied to machine learning in portfolio allocation. Literature synthesis in progress.</p>
                             </li>
-
                             <li class="timeline-item">
                                 <div class="timeline-meta">
-                                    <div class="timeline-date">October 2026</div>
+                                    <div class="timeline-date">December 2025</div>
                                 </div>
-                                <h4 class="timeline-title">PhD Qualifier - Passed</h4>
-                                <p class="timeline-text">
-                                    Formal assessment of research progress and plans for the remainder of the
-                                    PhD at the University of Twente.
-                                </p>
-                            </li>
-
-                            <li class="timeline-item">
-                                <div class="timeline-meta">
-                                    <div class="timeline-date">October 2026</div>
-                                    <span class="timeline-separator" aria-hidden="true">&middot;</span>
-                                    <span class="tag">Training</span>
-                                </div>
-                                <h4 class="timeline-title">Green Finance Week</h4>
-                                <p class="timeline-text">
-                                    Participation in Green Finance Week at the University of Twente in Enschede, the Netherlands.
-                                    Representatives from the Philippines, Thailand and Vietnam worked with partners from Belgium, Italy, the Netherlands, Poland and Romania.
-                                </p>
-                            </li>
-
-                            <li class="timeline-item">
-                                <div class="timeline-meta">
-                                    <div class="timeline-date">30 November 2026</div>
-                                    <span class="timeline-separator" aria-hidden="true">&middot;</span>
-                                    <span class="tag tag-accent">Talk</span>
-                                </div>
-                                <h4 class="timeline-title">Digital Finance for Supervision - European Central Bank, Frankfurt</h4>
-                                <p class="timeline-text">
-                                    Presented &ldquo;Linking 10-K risk disclosures to macro news headlines&rdquo;
-                                    at the MSCA DIGITAL Network workshop held at the European Central Bank.
-                                    <br>
-                                    <a href="https://digital-ai-finance.github.io/digital-finance-supervision/#about" target="_blank" rel="noopener noreferrer" class="card-link">&rarr; Event Details</a>
-                                </p>
-                            </li>
-
-                            <li class="timeline-item">
-                                <div class="timeline-meta">
-                                    <div class="timeline-date">2027</div>
-                                </div>
-                                <h4 class="timeline-title">Core Research (Planned)</h4>
-                                <p class="timeline-text">
-                                    Further investigation of risk management applications, development of new
-                                    methods and preparation of additional publications.
-                                </p>
-                            </li>
-
-                            <li class="timeline-item">
-                                <div class="timeline-meta">
-                                    <div class="timeline-date">2028-2029</div>
-                                </div>
-                                <h4 class="timeline-title">Thesis Completion (Planned)</h4>
-                                <p class="timeline-text">
-                                    Thesis writing, preparation of final publications, industry validation and
-                                    PhD defense.
-                                </p>
+                                <h4 class="timeline-title">Project Launch</h4>
+                                <p class="timeline-text">Start of the industry PhD project at the University of Twente in collaboration with Quoniam Asset Management.</p>
                             </li>
                         </ol>
                     </div>
 
-                    <div>
-                        <h2 id="recent-events" class="mb-4">Recent Updates</h2>
-
-                        <div class="card mb-3">
-                            <h4>Open Source Code Release</h4>
-                            <p class="card-text">
-                                MIT-licensed tools for checking LaTeX citations and extracting risk disclosures from SEC 10-K filings.
-                                <br>
-                                <a href="https://github.com/HoffmannDennis/latex-claim-and-bib-checker" target="_blank" rel="noopener noreferrer" class="card-link">&rarr; LaTeX Claim &amp; Bibliography Checker</a>
-                                <br>
-                                <a href="https://github.com/HoffmannDennis/edgar-10k-item1a" target="_blank" rel="noopener noreferrer" class="card-link">&rarr; SEC 10-K Item 1A Risk Factor Extractor</a>
-                            </p>
-                        </div>
+                    <div class="timeline-aside">
+                        <h2 id="featured" class="mb-4">Featured</h2>
 
                         <div class="card mb-3 event-card">
-                            <figure class="event-photo">
-                                <img src="assets/images/events/2026-11_ecb_digital-finance-for-supervision.jpg" width="1600" height="1067" loading="lazy" decoding="async"
-                                     alt="Group photo of workshop participants in front of the European Central Bank name wall and European flags">
-                                <figcaption>Participants of Digital Finance for Supervision at the European Central Bank, Frankfurt am Main, 30 November 2026</figcaption>
-                            </figure>
-                            <span class="tag tag-accent">Talk</span>
-                            <h4 class="mt-2">Digital Finance for Supervision | European Central Bank</h4>
+                            <span class="tag tag-code">Code Release</span>
+                            <h4 class="mt-2">SEC 10-K Item 1A Risk Factor Extractor</h4>
                             <p class="card-text">
-                                Presented &ldquo;Linking 10-K risk disclosures to macro news headlines&rdquo;
-                                at the MSCA DIGITAL Network workshop held at the European Central Bank.
+                                MIT-licensed code for extracting Item 1A risk factors from SEC Form 10-K filings.
                                 <br>
-                                <a href="https://digital-ai-finance.github.io/digital-finance-supervision/#about" target="_blank" rel="noopener noreferrer" class="card-link">&rarr; Event Details</a>
+                                <a href="https://github.com/HoffmannDennis/edgar-10k-item1a" target="_blank" rel="noopener noreferrer" class="card-link">&rarr; View Repository</a>
                             </p>
-                            <div class="event-meta" style="margin-top: 0.5rem;">
-                                November 30, 2026 &middot; European Central Bank, Frankfurt am Main, Germany
-                            </div>
                         </div>
 
-                        <div class="card mb-3 event-card">
-                            <figure class="event-photo">
-                                <img src="assets/images/events/2026-09_tu-dresden_ai-in-finance.jpg" width="1600" height="1066" loading="lazy" decoding="async"
-                                     alt="Group photo of conference participants wearing TU Dresden caps at Impact Hub Dresden">
-                                <figcaption>Participants of the 3rd Conference on AI in Finance, Impact Hub Dresden, September 2026</figcaption>
-                            </figure>
-                            <span class="tag tag-accent">Talk</span>
-                            <h4 class="mt-2">3rd Conference on AI in Finance | Financial Decision Making</h4>
+                        <div class="card event-card">
+                            <span class="tag tag-code">Code Release</span>
+                            <h4 class="mt-2">LaTeX Claim &amp; Bibliography Checker</h4>
                             <p class="card-text">
-                                Presentation of Working Paper: &ldquo;When Disclosed Risks Materialize: Firm-Level
-                                Narrative Risk from 10-K Filings and Macro News&rdquo; in the Paper Development Workshop.
+                                MIT-licensed code for checking LaTeX citations against bibliography metadata and cited abstracts.
                                 <br>
-                                <a href="https://tu-dresden.de/bu/wirtschaft/bwl/finance/events/ai-in-finance-conference/3-aif" target="_blank" rel="noopener noreferrer" class="card-link">&rarr; Event Details</a>
+                                <a href="https://github.com/HoffmannDennis/latex-claim-and-bib-checker" target="_blank" rel="noopener noreferrer" class="card-link">&rarr; View Repository</a>
                             </p>
-                            <div class="event-meta" style="margin-top: 0.5rem;">
-                                September 17, 2026 &middot; TU Dresden, Germany
-                            </div>
                         </div>
-
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Newsletter / Subscribe -->
-        <section id="stay-updated" class="section bg-alt">
-            <div class="container">
-                <div class="text-center">
-                    <h2>Stay Updated</h2>
-                    <p class="mb-4" style="max-width: 600px; margin-left: auto; margin-right: auto;">
-                        Check back here for the latest news and publications.
-                    </p>
-                    <div>
-                        <a href="publications.html" class="btn btn-primary">
-                            View Publications
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Research Networks -->
-        <section id="research-networks" class="section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Research Network Events</h2>
-                    <p>Activities within our broader research community</p>
-                </div>
-
-                <div class="grid-3">
-                    <div class="card">
-                        <h4>COST Action CA19130</h4>
-                        <p class="card-text">
-                            Fintech and Artificial Intelligence in Finance (2020&ndash;2024). Working group
-                            meetings, training schools, and short-term scientific missions.
-                        </p>
-                        <a href="https://www.cost.eu/actions/CA19130/" target="_blank" rel="noopener noreferrer">
-                            Learn more
-                        </a>
-                    </div>
-
-                    <div class="card">
-                        <h4>MSCA Digital Finance</h4>
-                        <p class="card-text">
-                            Marie Skłodowska-Curie Actions network on digital finance.
-                            PhD training, secondments, and research collaborations.
-                        </p>
-                        <a href="https://www.digital-finance-msca.com/" target="_blank" rel="noopener noreferrer">
-                            Learn more
-                        </a>
-                    </div>
-
-                    <div class="card">
-                        <h4>Academic Conferences</h4>
-                        <p class="card-text">
-                            Target venues include NeurIPS, ICML, ICAIF,
-                            and quantitative finance conferences.
-                        </p>
                     </div>
                 </div>
             </div>
